@@ -351,14 +351,27 @@ def search_image_url(title):
 
 
 COMMONS_TERMS = {
-    "tv": "television studio", "film": "cinema film festival", "theater": "theatre stage",
-    "music": "concert stage", "mix": "red carpet event",
+    "tv": ["television studio interior", "broadcast studio"],
+    "film": ["cinema auditorium interior", "movie theater interior"],
+    "theater": ["theatre auditorium interior", "opera house interior"],
+    "music": ["concert hall interior", "stage lighting concert hall"],
+    "mix": ["festival stage lights", "red carpet venue", "theatre facade"],
 }
+# Regle: salles, scenes, foules, monuments seulement; jamais de portraits identifiables.
+PERSON_WORDS = re.compile(r"portrait|actor|actress|singer|musician|guitar|drummer|performer|\bman\b|\bwoman\b|\bgirl\b|\bboy\b|\bborn\b|\bwith\b|\band\b.*\bat\b|selfie|president|minister|player|band\b", re.I)
+if CREDITS.get("_commons_rule") != "venues-v1":
+    for _k in [k for k in CREDITS if k.startswith("assets/data/images/cm-")]:
+        del CREDITS[_k]
+    CREDITS["_commons_rule"] = "venues-v1"
 OK_LICENSES = ("cc0", "public domain", "pd", "cc by", "cc-by")
 
-def commons_fallback(title, category):
+def commons_fallback(title, category, _tried=()):
     """Image libre (Wikimedia Commons) avec credit exact; None si rien de sur."""
-    term = COMMONS_TERMS.get(category, "culture event")
+    terms = COMMONS_TERMS.get(category) or ["theatre auditorium interior"]
+    left = [t for t in terms if t not in _tried]
+    if not left:
+        return None
+    term = left[int(hashlib.md5(title.encode("utf-8")).hexdigest(), 16) % len(left)]
     url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
         "action": "query", "format": "json", "generator": "search", "gsrsearch": term + " filetype:bitmap",
         "gsrnamespace": 6, "gsrlimit": 30, "prop": "imageinfo", "iiprop": "url|extmetadata|size",
@@ -374,6 +387,10 @@ def commons_fallback(title, category):
     for page in (data.get("query", {}).get("pages", {}) or {}).values():
         info = (page.get("imageinfo") or [{}])[0]
         meta = info.get("extmetadata") or {}
+        desc = " ".join([page.get("title", ""), meta.get("ImageDescription", {}).get("value") or "",
+                         meta.get("Categories", {}).get("value") or ""])
+        if PERSON_WORDS.search(re.sub(r"<[^>]+>", " ", desc)):
+            continue
         lic = (meta.get("LicenseShortName", {}).get("value") or "").strip()
         if not lic or not lic.lower().startswith(OK_LICENSES) or re.search(r"(^|[\s-])(nc|nd)([\s-]|$)", lic.lower()):
             continue
@@ -383,7 +400,7 @@ def commons_fallback(title, category):
         artist = html.unescape(re.sub(r"\s+", " ", artist))[:60] or "auteur inconnu"
         cands.append((info["thumburl"], "Wikimedia Commons / %s (%s)" % (artist, lic)))
     if not cands:
-        return None
+        return commons_fallback(title, category, _tried + (term,))
     n = int(hashlib.md5(title.encode("utf-8")).hexdigest(), 16)
     for k in range(len(cands)):
         thumb, credit = cands[(n + k) % len(cands)]
