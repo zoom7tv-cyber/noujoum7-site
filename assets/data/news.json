@@ -1,19 +1,7 @@
 {
   "updated_at": "2026-12-01T16:11:18.110097+00:00",
-  "count": 56,
+  "count": 46,
   "items": [
-    {
-      "id": "5a0f14c3bd",
-      "title": "الجوع والبرد يحاصران عائلات أفغانية",
-      "url": "https://www.hespress.com/%d8%a7%d9%84%d8%ac%d9%88%d8%b9-%d9%88%d8%a7%d9%84%d8%a8%d8%b1%d8%af-%d9%8a%d8%ad%d8%a7%d8%b5%d8%b1%d8%a7%d9%86-%d8%b9%d8%a7%d8%a6%d9%84%d8%a7%d8%aa-%d8%a3%d9%81%d8%ba%d8%a7%d9%86%d9%8a%d8%a9-1848906.html",
-      "source": "",
-      "category": "mix",
-      "category_label": "ميكس",
-      "region": "morocco",
-      "published": "2026-12-01T15:50:15+00:00",
-      "excerpt": "في فناء أحد المنازل بمدينة غزنة في شرق أفغانستان، تغذّي فتاة النار في موقد باستخدام مخلفات البلاستيك لإعداد الخبز، في ظل أزمة جوع حادة تعصف بالبلاد.وحذّر…",
-      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/afghanistan-famine-1.jpg"
-    },
     {
       "id": "41827f11b5",
       "title": "النجوم يقدمون واجب العزاء للممصم ايلي صعب بوفاة والدته، من بينهم وائل كفوري وهيفا وهبي ونادين لبكي",
@@ -75,18 +63,6 @@
       "image": "assets/data/images/2af1775766d6fa-hq.jpg"
     },
     {
-      "id": "58d5cd353f",
-      "title": "تجمّع المواقع الالكترونية في دعوى الجمّيل على أبي نجم: نرفض تقييد الحريّات",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95QzkzWVRRenRjNGZMX2NmMmx2QW4xa0tXTmstS1I4OVpSSWcyX3l4aXUwNktVV251ZWJ2Q3F1eGtMYW5mQ29FZnBxZ05tUQ?oc=5",
-      "source": "",
-      "category": "mix",
-      "category_label": "مشاهير",
-      "region": "arab",
-      "published": "2026-12-01T15:09:20+00:00",
-      "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/75237bfc08b10e-hq.jpg"
-    },
-    {
       "id": "9edc7c256c",
       "title": "ليلة الموضة البريطانية : الفائزون وأجمل إطلالات النجمات",
       "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPMHlJQUx1c2VxUEFHWGtNUl9NUE9JZjNVWXlDcEV0UDdra0NvTWw2UkQ4UGxHVHZQa1JBVjRIX1RmRFZpX05LVjRVOXJhb3RCSkdGSHZFYmJ4WjNscXlBNW1oNm1QamNXYktjQWQ4amp0QUNtNDkwOUdkeW4zeXBGT3N6VjFfYU1YUGVuWFdrS0hKQVVQTllybm56dmY5bzZtWG8tMlEzUkZ1MEFUcWFpRzBUZUZMS2MzOTBhY0U0ZzlRWUYwb3E2TzQ4Qm5pdmVOcnZpNHM4TFRkVEM5T1VUUHNmVEQ2aHUzY3dTU1prSW5OazJSNkNMZGtMWFFEeUttVW1PUDJBUkhRVWlZMXZ4cFJwcUdtdkpzanZTN2FXb2k4ZTZ5Y0xqMFlweVNkdjQ1TEF0ZVJCNE9CY19ucG9BWkdhU2F3dUtWTDlxX2RaYU1sRTBiUzg5akVtcS16eHFpVVJFWFdVVUNrX1oyZGxsa19mbHdHQ0pObVZOLVBUbXRiYnpLa01UMXhuZnhTbHVLU0tJWUhKbkdXM3pfcTBpZWdtYVNIenAtMHJpOEFiMXllc3JwellzQTVnV1Y0emJkN3ZlTldrbTVENFdybXJBYk1FTi05QW9YUjBRVw?oc=5",
@@ -135,18 +111,6 @@
       "image": "assets/data/images/3ef40ed0e12df9-hq.jpg"
     },
     {
-      "id": "d38050a86f",
-      "title": "بعد فوزه بجائزة في مراكش، انتهاء تصوير فيلم هاملت من عزبة الصفيح",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KSlN6RGtUVXlWd01qZGpfTjZvSEJic3RKS1RtSlZ6M0cwcFlUZTRkZFA3b21fUmNJcjFwandjTEZCc1VmY2Vn?oc=5",
-      "source": "",
-      "category": "film",
-      "category_label": "أفلام",
-      "region": "morocco",
-      "published": "2026-12-01T14:36:00+00:00",
-      "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/bdb4f99a1e9c31-hq.jpg"
-    },
-    {
       "id": "0fa4714e64",
       "title": "في سابقة إفريقية، انطلاق المهرجان الدولي لأفلام السياحة بمدينة الداخلة",
       "url": "https://www.hespress.com/%d9%81%d9%8a-%d8%b3%d8%a7%d8%a8%d9%82%d8%a9-%d8%a5%d9%81%d8%b1%d9%8a%d9%82%d9%8a%d8%a9-%d8%a7%d9%86%d8%b7%d9%84%d8%a7%d9%82-%d8%a7%d9%84%d9%85%d9%87%d8%b1%d8%ac%d8%a7%d9%86-%d8%a7%d9%84%d8%af%d9%88-1848875.html",
@@ -157,30 +121,6 @@
       "published": "2026-12-01T14:30:25+00:00",
       "excerpt": "احتضنت مدينة الداخلة، اليوم، انطلاق فعاليات الدورة الثامنة والثلاثين من المهرجان الدولي لأفلام السياحة، في أول تنظيم لهذا الحدث بالمغرب وإفريقيا، بعدما…",
       "image": "https://i1.hespress.com/wp-content/uploads/2026/12/dakhla-tourisme-2.jpg"
-    },
-    {
-      "id": "77a81a738f",
-      "title": "المغرب ينخرط في ترتيبات استقرار غزة",
-      "url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d9%86%d8%ae%d8%b1%d8%b7-%d9%81%d9%8a-%d8%aa%d8%b1%d8%aa%d9%8a%d8%a8%d8%a7%d8%aa-%d8%a7%d8%b3%d8%aa%d9%82%d8%b1%d8%a7%d8%b1-%d8%ba%d8%b2%d8%a9-1848775.html",
-      "source": "",
-      "category": "mix",
-      "category_label": "ميكس",
-      "region": "morocco",
-      "published": "2026-12-01T14:15:10+00:00",
-      "excerpt": "أعلن نيكولاي ملادينوف، الممثل السامي لمجلس السلام في غزة، أمام مجلس الأمن الدولي، أمس الاثنين، التوصل إلى اتفاقات مشاركة في قوة الاستقرار الدولية المرتقبة…",
-      "image": "https://i1.hespress.com/wp-content/uploads/2026/05/gaza-israel-4.jpg"
-    },
-    {
-      "id": "d3cc13182f",
-      "title": "موعد حفل جوائز \"الكاف\"، نجوم المغرب في سباق التتويج بأبرز جوائز الكرة الأفريقية بلاغوس النيجيرية",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQYVVCazNLbUJiTnJfZjZzb3pzZ0g3LUF4X1BwUUhpSE03WlBhQmNSbUFSZENVMlA4XzR5cVd2aTlDdzY0YjRuUVUzLXZEVGV3WC05MkxOUW9iaUwxR3hDbXl5SzM1QkxvVHlKYWpORkdZMmpnbnJwdjRPZ1hIWFpaekdMbWxqZDVBcUNaNHY4QU5PQW1zTHI0UktuMThyd1dMVzJFV2ExTllHQWZudTMzN0pvbmRFblZseGx5ajEzUHIzTm1UUElFZDJpRVpoREdkSzJwQUN5NlZVRUhTUmZwU1N3Ukh4NDdEWkZpdjVsZHNqczFGMFNTNGtsNlpyR0U5S183ZGNmUkszMDk3OF83NTN3TWRVSkRYZWM5Vng5WG1xTHBfVm9aWGJpV1dMRHRSQmF1NklfMA?oc=5",
-      "source": "",
-      "category": "mix",
-      "category_label": "ميكس",
-      "region": "morocco",
-      "published": "2026-12-01T14:05:55+00:00",
-      "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/7b4eb427dc5dc0-hq.jpg"
     },
     {
       "id": "2b74b0d654",
@@ -195,30 +135,6 @@
       "image": "assets/data/images/c0c93237ce6939-hq.jpg"
     },
     {
-      "id": "ffee8985a2",
-      "title": "بدء تنفيذ حكم حبس الفنان محمود حجازي شهراً في قضية التعدي على زوجته",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE44cUlub2ZSMUhuY1FPRElFcVQwbVNTSElMb0RUSGRwREtWdVlJZEswRFUybmUzMlBjVklUdHRxcF9KT3dpaEp4dw?oc=5",
-      "source": "",
-      "category": "mix",
-      "category_label": "مشاهير",
-      "region": "arab",
-      "published": "2026-12-01T13:47:00+00:00",
-      "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/1598d43548246f-hq.jpg"
-    },
-    {
-      "id": "f45c1954b2",
-      "title": "برعاية أكاديمية الفنون، محمد جمعة يناقش \"تحديات الاحتراف\" في مهرجان المسرح العربي",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LWmZ4d20teVd1X1FnblB2b0ZOVXp2Rm8tSUZRWkpBZWpRYkJqVmNxZnRRYmt5YndkZTRoMWlEcUtpUVllaTF5S2EtU2Y1MG5yeHR4dzJ1RG1JNFk2cmFV?oc=5",
-      "source": "",
-      "category": "theater",
-      "category_label": "مشاهير",
-      "region": "arab",
-      "published": "2026-12-01T13:31:00+00:00",
-      "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/438f1a6faaf9af-hq.jpg"
-    },
-    {
       "id": "c2378df035",
       "title": "مهرجان مكناس للمسرح في دورته الخامسة، انفتاح على تجارب مسرحية من المغرب وخارجه واحتفاء بروح نبيل لحلو",
       "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9DSmd0NzRtdG1RVWwtdzJ5X0FQOXJPVkZtRUg2VnE4azI5U2VUbzdLYWE4dVo0SVBobWN1TFRwTQ?oc=5",
@@ -229,18 +145,6 @@
       "published": "2026-12-01T13:20:52+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
       "image": "assets/data/images/0ef402786718d6-hq.jpg"
-    },
-    {
-      "id": "0260bf12e4",
-      "title": "مهرجان مكناس للمسرح يستعد لإطلاق دورته الخامسة بمشاركة أزيد من 12 عرضا وتكريم روح الراحل نبيل لحلو",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQQTRpZ0ZXcDlfclRtQzIyWkxrbUljU0pEc3VTU3hNQUpxY2pONUFkRGZkZHIwNmh6WTVkUC1CZzQtYlcyUkxBNU5lQjUyaFFsWjIzckNUNlAxSDVGWTBtNVhtT0tzSHFIM2hjM2kxSTJXa1FOZTdrUXdvZlRGWlQ2dndudXhYMjA2LS11SWFFdkVXMTBsMGMtOXFKUXBmTWtiU3R2dVNnMnJsUWtlREV3NEQ5bXN6cG5CeEx5b1RqNU5lc2tzRWVXWXg1Ml9rbm91YXNCTUZFaW5zZldvVVFUOGZwVlRZSEJETTZRQW1UbmpLNlJ4LVB2TEwzWHlUZkZjZ1gzdXRGWkNuakh2VjlNVW5FWXc3Z3NMOWxyaXFRY3QwSVU4OF9KcTBBcXlHc1RWUm9TTTZUWi1NMzQxUVBQaWpB?oc=5",
-      "source": "",
-      "category": "theater",
-      "category_label": "مسرح",
-      "region": "morocco",
-      "published": "2026-12-01T13:10:14+00:00",
-      "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/8e4adaa7a06316-hq.jpg"
     },
     {
       "id": "9e967c169d",
@@ -279,18 +183,6 @@
       "image": "assets/data/images/5c8c3728e98c73-hq.jpg"
     },
     {
-      "id": "834c1c32ec",
-      "title": "المعهد العالي للفن المسرحي يتوج مسار الفوج السادس والثلاثين بحفل تخرج بالرباط",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lYnBvVFdfR2c1dTBMUTJfc1d6anFCWUItRklJMC1NX1YtTGh4dWFsYklOcFlxSl9UZGp2YklMVXhWMXk1S0tIQmlhTDNqRE04UEh6ZnRB?oc=5",
-      "source": "",
-      "category": "theater",
-      "category_label": "مسرح",
-      "region": "morocco",
-      "published": "2026-12-01T12:20:29+00:00",
-      "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/d754766a062dd0-hq.jpg"
-    },
-    {
       "id": "be8fea073f",
       "title": "أفاية: الاختيار والصَّدى، عن المهرجان الدولي للفيلم بمراكش",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NNmtKaVR6YUFmOEhOOHczVWI5TlQ0NFRBOVBvYjd2YkNUdEkxTktsSDFOMUJCT1d6amgzTzM5NHU5WUk2NVdfLVZUQU9mUnRTaFNVSVJuZ2p5MHV6UTlLYzRlZmt1a002YXRj?oc=5",
@@ -325,18 +217,6 @@
       "published": "2026-12-01T11:41:30+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
       "image": "assets/data/images/f372d3fa5aac31-hq.jpg"
-    },
-    {
-      "id": "ac230132bc",
-      "title": "رامي عياش يشوق جمهوره لـ إحنا عسل وطحينة ونجم مصري مفاجأة الكليب",
-      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOZi12Zklzalo0bnlTSEF6X2s0cjZHVlhjbzdzb3BuTTlUVkdaWVZCX2FRNVNUbGdrRjBabThUM3AtR25pZTVJVHJVY3Q1WVRSOWFfSlJFX2dHZ2VHQU5YazNIYWFhZGVRQ2hRWjFiRERya0NFeHN3N0ZJY2tYRllIZUx6Wnhzdk9VUVh1MmozbTJxYzY4Qm9NM0RMYThFVEp6V3o0Sm96RTZKc09kOXFkUHlFWlp1MWVrN0RLUnlhaDNad05fUlB4WlFZaTVtR0FScXdXT21JdXl6WFdvUlppcElqRjVMbWd2YUJXQnhqTkh5aUx3WWE2Sk1wRGVsNlVfckdkWnJnb2RPb0V2MjJiNURCZnRpaVpubW9QRGhYOXcwYkdVSDcxREhSMVhWc3BJTnA4blZWLWtaeWxYQUtfZ0Z5V3Q1UVRzNDRsQ1NZUGkyOUhxT1MzZWRUN0pyQzBBVF9fRkpWVzRabFU4RFhaMUFENVVHMGdRX055Y1FObnprYm5xdElOdDMxeFpWYW9vVWdZb3BFUDNuZ3h0cmVtSFZIOGYtRkhEa3pPVFZn0gGoA0FVX3lxTFB5N2RGSzlMclFMczJ3aXdNcUE2YkhxWEFUVFpqakpVT3dCUE5vdFg4bWVoYXNTaTkyTVdGWVBKUW8zVjlJZmVDc2ZBVUtVSmlzWm5URkdVVTJ6NEFzNWR3WUtvTGVPNU81RWxPTW9zTG95bmRhQ0xmanhNdk8zUjFScllaU3cxYmJFb292V1oweXVoT1E2LTZDOHBCLU1zTXJsb18tZnNfVkJ0R1NsT0Vpb2dudk8yR3AybFFYT0RTVHVFZjRwcEJ3QzhUd1ZnLXcwcDd1Ti1pRi1HbmxsNzFOUU80QmZLV09nSk9nN2JjeVZKRWxlYmNjd2hUX0d4Y2dHeU44U21LaGQ0ZjlRbnI5dVdSS3BVMGdLMEpFemVKaTRyVTN4OGZFQnJRZHliM0kxOTBwbi1OejJCa3M1Z3NoZHVSR3ZwYktFaFZvVlBLMk00TUZqYmllSk02ZnlzOUpKQldLNlR1ajl2WnhSazktclJYNE1xd1czcDlvR25ORnlYQ0hpM2FOZE4yQUFjdlRWVEs0QlBfV3VteWFyUVVJRTN0Nm8yUkk?oc=5",
-      "source": "",
-      "category": "mix",
-      "category_label": "مشاهير",
-      "region": "arab",
-      "published": "2026-12-01T11:41:00+00:00",
-      "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/3be236228a32be-hq.jpg"
     },
     {
       "id": "9221a732b5",
