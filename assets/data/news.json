@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-01T21:05:19.343696+00:00",
-  "count": 68,
+  "updated_at": "2026-12-01T22:46:36.174582+00:00",
+  "count": 71,
   "items": [
+    {
+      "id": "00bf93a92b",
+      "title": "صوت مغربي من السبعينيات يقتحم عالم \"جي تي إيه 6\" عبر أغنية \"الزمان صعيب\"",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKVXk1RmwyczY1N1Y0WW9VWXhpRnQ1SGNBdGJWa0xnZWVBbm1vb1RfaDVJWlg2d09DZVlPVnVkdkQtT2w5V0x5VnlLVmFRYllsVVJ1S3E1U0Nncml4SDZnV05TczlYT2pXaDR3cGpyb3NKSjdGLTEtRkpB?oc=5",
+      "source": "",
+      "category": "music",
+      "category_label": "موسيقى",
+      "region": "morocco",
+      "published": "2026-12-01T22:36:47+00:00",
+      "excerpt": "أخبار الفن والثقافة بالمغرب.",
+      "image": "assets/img/video-concert.jpg"
+    },
+    {
+      "id": "bdb4fac294",
+      "title": "مكناس، الدورة الخامسة لمهرجان المسرح تجمع الإبداع المغربي بتجارب دولية",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JOGM4YmpWSlQzMk1sandzUXlibGFUNGRPazUyVmlTc2RvVVNqOGFXaS1HZ00tMkVmUUgyRUxPMDRvVXNqaUlFLVA2NGxNMjlqUFBSdEFsTQ?oc=5",
+      "source": "",
+      "category": "theater",
+      "category_label": "مسرح",
+      "region": "morocco",
+      "published": "2026-12-01T22:27:00+00:00",
+      "excerpt": "أخبار الفن والثقافة بالمغرب.",
+      "image": "assets/img/hero-ballet.jpg"
+    },
+    {
+      "id": "901629fd05",
+      "title": "طنجة تستعد للاحتفاء بالسينما المغربية، المهرجان الوطني للفيلم يحدد موعد دورته السادسة والعشرين - الأحداث",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGWUR1M2N4TWRkeU96OWFhSGlPbThqUzRjdGJwbEllMlFxY1VnNnh1TzFJbU55WUh2S2FkbTBVczBMOGN5aHg1cUJlcVJEZlox0gFWQVVfeXFMTzZSMGtQeHFEemcwYXF4U3hXQ2lkWnJ0SVV4T0FISW5PWklxN1N0WThXaXBQcm9qZVgtMDBQSzJ5VGs0VG1LSVQ5WHlQYmJKT0h2LTdMVVE?oc=5",
+      "source": "",
+      "category": "film",
+      "category_label": "أفلام",
+      "region": "morocco",
+      "published": "2026-12-01T21:53:06+00:00",
+      "excerpt": "أخبار الفن والثقافة بالمغرب.",
+      "image": "assets/img/hero-stage.jpg"
+    },
+    {
+      "id": "f57980d009",
+      "title": "بغداد تستقطب نجوم الغناء",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZYVFEVUlqRjlsX2lfU2VTSXl3dzAtdVExUUsybVBfSG5WbVNCdk9UdDJFc3B1X25ZVDRFMjNLbzhHRGRrcVow?oc=5",
+      "source": "",
+      "category": "music",
+      "category_label": "مشاهير",
+      "region": "arab",
+      "published": "2026-12-01T21:08:53+00:00",
+      "excerpt": "أخبار نجوم الفن العربي.",
+      "image": "assets/img/video-concert.jpg"
+    },
     {
       "id": "2dd4faaf4c",
       "title": "حضور فني ورسمي، النجوم يودعون والدة إيلي صعب",
@@ -10,7 +58,7 @@
       "category": "mix",
       "category_label": "مشاهير",
       "region": "arab",
-      "published": "2026-12-01T20:52:21+00:00",
+      "published": "2026-12-01T20:52:55+00:00",
       "excerpt": "أخبار نجوم الفن العربي.",
       "image": "assets/data/images/2dd4faaf4caaa5-hq.jpg"
     },
@@ -27,6 +75,18 @@
       "image": "assets/data/images/f6f283d5d272de-hq.jpg"
     },
     {
+      "id": "5d8238799e",
+      "title": "المسرح الملكي بالرباط، حفل استثنائي للنجم العالمي جيسون ديرولو يوم 4 دجنبر",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSeXZYc0NPTDZiejVsQ09aUWwweG1iTUtQdFRXMGZVSzlJZ3BiQ19jSW8xbDhYUDN2UXlJcmpLamtZWGdWUTQ1R0xPdEhJcEg1SWFJOE1xNG1KdGtQ?oc=5",
+      "source": "",
+      "category": "theater",
+      "category_label": "مسرح",
+      "region": "morocco",
+      "published": "2026-12-01T19:34:03+00:00",
+      "excerpt": "أخبار الفن والثقافة بالمغرب.",
+      "image": "assets/img/hero-ballet.jpg"
+    },
+    {
       "id": "73a0cb5adc",
       "title": "مسرحية \"المصعد\" تمثل المغرب في المسابقة الرسمية لمهرجان المسرح العربي",
       "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNV0JOQllRcmpoUmhNSXFLTG4yV09VSW02SlZRZThWWHdxbFpQRG5RQTBXc2s4MDBQekc1RzRSaE5xVFJWazQ1NnpjX3B2amdFdjlaNEpsYnE5bHpNVlNuYmhmSHNkV29IOVkwX1Z6TXNXSzdhU0VNRU1uYlRVT1ZETVlfTkh2dl9ra2VWNTVET3NrOFFBRmRtck8wNGlBaUdGRkJUVG45M2F5SURDU2t2MUprNndhMHcxTFJiSkoySFpaREpCY1doSGRESVI3VEZqQVZGVmdQbVN2YmRMaGd6MEh2UWJobmJncG9rbF9pNS10RDdHTktiZ3RwWVZ4RkdmWkROWEpTRExXZUlVOTBwc2plQWloWkdjdVRQQlBXRzlxQUVSZ0FIRlRlbFdZWFFXcFY4RFoyaFA1dFZOcGxHSS1BT0NyQ3pNUURPZmJBTWg5UjdGV2NEX2xva0JiZ0ty?oc=5",
@@ -37,18 +97,6 @@
       "published": "2026-12-01T19:28:52+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
       "image": "assets/data/images/b40742c6465413-hq.jpg"
-    },
-    {
-      "id": "00fcea8037",
-      "title": "نجم كولومبيا بعد هدفه القاتل أمام مصر: واجهنا خصمًا صعبًا لا يتوقف عن المحاولة",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RaENWc1Y3T0ZSSGtCZ19jRVU4R19oZzdnbjZqLTB3V0xkTGtHRnVoVmJzeFU3MHhiUlhkeTllejNJZ1EtZkNsUGVXOGRMRWpycHNr?oc=5",
-      "source": "",
-      "category": "mix",
-      "category_label": "مشاهير",
-      "region": "arab",
-      "published": "2026-12-01T19:03:22+00:00",
-      "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/930c45f3e364ac-hq.jpg"
     },
     {
       "id": "ba54034a85",
@@ -99,18 +147,6 @@
       "image": "assets/data/images/c48ef0e74fe463-hq.jpg"
     },
     {
-      "id": "85de419240",
-      "title": "الإدانات الأخلاقية لسلوك بعض الفنانين المصريين تطال الفن",
-      "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxOd3QtdGNnN2J4VUZhQ3h1TDdkMHhEQWRadlF5NnYyVkhWSGc5MjQwYW1LOERPMTR2RW9vMVhSMmd0YzhpMXR3TXpwN1BacHItYzhQTHp0T3FPVUw4U2U4R3M0NE5tV3V6eDBKb1FVUloxZjBfdWxDaEYzbjRqZzJDX2JXdWR6UHhQSklVWWxZY0VvRFQ0M3EzWl94cWlHLVZNd2F1VnJOTlNmNDJ2Y25KMDR1aFlDb2loWGs1TFBqeXdkeEhoOGRpMWdEbUV6U2NrazVzQlVqcDdEWE1OU3A4N253bFFuWU9iTjdaZUZfY1Q1SVBBZm9RZ0dPNkR5MXp1Q1Exa1kyb1A4X0hNbDgxVHBJYUdXcnBkNUpLb0thYlZ2ZzVzby10b2pra0pjdkhmTGp6NFFkLXJtRmV1UDBMc1doSGlvUFRuaWd3bGZXdVpsYWV1RHZMdDF3WU5nWlMxRGxBU2dfc3llR0x3amNTU0EtSFl3cmotQUZ5U3FtSy0tMWJKcFF1V2dnbGMxRnd2bl84Z0g3SGoyMFJlVGluTXdoWmNVMGVtZ1QxSGZVeGJoNlZBRlBZanBuVXg2S2lDWm00YU9Tb0Q3c2R3R211Rzh6eDY2bjJMMEpDRElveXNadkxjR0RteTJ5blZUWkFiZFFEWlhTT290aTNyNzFtelNSRXZxeW9ycE9lcFhKd05TXy1BbnVCQVR4M3ptdzRpWDlqOXhmdDQ3Z3hO?oc=5",
-      "source": "",
-      "category": "mix",
-      "category_label": "مشاهير",
-      "region": "arab",
-      "published": "2026-12-01T17:39:55+00:00",
-      "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/85de419240a44f-hq.jpg"
-    },
-    {
       "id": "c844b4eff3",
       "title": "تقديراً لنشاطاته المتعدّدة \"صديق النجوم\" حسام فرفور يحصد تكريماً في تركيا",
       "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxNUTFQNXp2dzhaY0VSVG1sVDFQc1pXSklON1djQ0NPTmRCU0ZuSmloRHJLdXdTV2VSZEdvZzU3b24wS2NHb3d1Slk2cjdVWmNIcklxQ1J3SktteGpMem01eVFjUEppOG5qdTBhckw1eG15M1pVRHpQQ0NTbFI2dXlQd1BRWDFYVUstN0Y1dG9vZ3RtcGsxNUp3MWRPQmpreEc5a203cHpHRmlwSmd3UlYtaFM3MWZBN0l6QU9TV1FZR1NWWHBYb1B0a0hhVTBhWkpfZmp0aDRSTHlwNVBXVXJWaW1PdkZnM0ExdTk1dDJtb2tlX19sOW1YYlNpOFBMRHcwV1RGUmx5cERtVy15QXRCMFZvVlVJT1BUZTg4SWczdzhSTXkzZHlLQ0d3X2M5Zm9rd0dncERxRk43WmdpU0JYdlpuY2NHc0h4eGZmUDNrcEkydThOSmlfV0ZmVHIyUkNFNWpMNmFyMmVIcHRrUFpGMF9qLUx6UU9uM1ZKYnpsYWdtVGY1Wk85UWtXam5LN0ZiLUNXRmRwd3VNWGhUb1pzbUdhMVNGY3hubngtWVZLTGpNUnlSM1dISg?oc=5",
@@ -147,16 +183,16 @@
       "image": "assets/data/images/66181c1ae6801f-hq.jpg"
     },
     {
-      "id": "8eea271a4e",
-      "title": "منها \"كامل العدد 4\" و\"عيون\" و\"طاهر المصري\"، . 6 مسلسلات خرجت من موسم رمضان 2027 | خبر",
-      "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxOTE54NzVHa1M1ZDJ6VHBBakZxWWp6Sjdmc1NUcEEteUx3b2FzRDEtVkNsak01dUVlaUUzbWppd21YM1pxU0M3Q2F4V19aT042UWpDNUdHUEROdTBjNWVYcU05a1BCVjRnc3pMSm5wWHZieDVCMkFaMnVILWhpQ2F5YUhCb2FLb0NzV1VhNU95RUQ3TXFKVEJlbUN4MGdtd08yTnZSeHNQT2tqTmlpRmFsd3hSRjA1NjNPZ2wtM3NMV0U3eW5ZRC1HM3dEbGY3RDd3aG5uV25mbERkVUQ1aDd1V0tyY2YtemJkREJYaXIxa25YMlhwQ1lUb3JOU0g3aWJMRGhOQ1RiQW1iNm5YR05IalcxNnBYZVVVeG1FT3JFeHhBRTNua2RoN09sSTBIUTJhWF9sTnJZemdacFlnbTRrX214Y3F1SnFkRzlqYkRfeTRmNVJOalJWYjVvY1hhN0lJWFpuM3kyRDVTdEMxYjNRRWxYSHdEdHBWdnBsLW5tNFJHU2RZOHpwemJaSk5XOC1SVVhHNzhqYW41b2lMRzYtNE1PYUxYWlhmM0Z1NFFkcGdBdmFXcDkxdGk5OFlkN1h3bGdvWVlwTng2UGhBd2c1eHlJcEpyTWVvVllsbTlqZGczYl9QQm5UdXUzYXVydV9fUFJJUFNwV3VrQWZaMTRwUlBhSV9fNFFFaWpUTm14cF8wWUdlWlBFQmFMWW5uaE1Fc1B0dERZSC1QV3c?oc=5",
+      "id": "938fd0f9dc",
+      "title": "نسرين طافش تحتفل بتتويجها بجائزة أفضل ممثلة عربية",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1adUp2MWZBY1V6Skk4MVRhTU5CeUY1RldjNWdzNjBXVHY3dHpobG5nZzgtQXVoOHJTcElSSDRMLXZPTXkzQVNMb1YxNEdHSEo2Qm4zMVh3?oc=5",
       "source": "",
-      "category": "tv",
+      "category": "mix",
       "category_label": "مشاهير",
       "region": "arab",
-      "published": "2026-12-01T16:41:49+00:00",
+      "published": "2026-12-01T16:47:50+00:00",
       "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/3c2237986f1c17-hq.jpg"
+      "image": "assets/data/images/938fd0f9dcb62a-hq.jpg"
     },
     {
       "id": "2ddd5cdc18",
@@ -171,18 +207,6 @@
       "image": "assets/data/images/16529fcca71d5c-hq.jpg"
     },
     {
-      "id": "938fd0f9dc",
-      "title": "نسرين طافش تحتفل بتتويجها بجائزة أفضل ممثلة عربية",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1adUp2MWZBY1V6Skk4MVRhTU5CeUY1RldjNWdzNjBXVHY3dHpobG5nZzgtQXVoOHJTcElSSDRMLXZPTXkzQVNMb1YxNEdHSEo2Qm4zMVh3?oc=5",
-      "source": "",
-      "category": "mix",
-      "category_label": "مشاهير",
-      "region": "arab",
-      "published": "2026-12-01T16:35:59+00:00",
-      "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/938fd0f9dcb62a-hq.jpg"
-    },
-    {
       "id": "b189187239",
       "title": "سحب فيلم \"وقائع زمن الحصار\" من \"مراكش السينمائي\" يوقظ أزمات مغاربية",
       "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxQQ1Z6R0ZkRW9sS180MVpRUG9NSVRuT0JYa2xLamdfc3FsVWVVRVJtODR4M2VIN3RxblpSU0VZVUhDNUJnUm1RaS1PdU5WZDVfcEk3NFlHdGZoWndtQlBtNTBjTEk4TW0xZTlKcGRsV2dkazlDNmgyY3ktTFNUNXl2WlFPTC1yeU9FUEcxbm9oNmNyU1hxNk9KN0ZSSXRTNnRzMVNwbnpwZUhwVlRhTkEyLVJoNGlPQUVUV3JETDljYXVxQkgwUGZTTUV3dk5iWV84SHpSNi1yNGVLZXZPeFlWdXBDV0NrenlkeEl3aU1vbzNkTUV5dTZsUk5LWGdPQ1A5X29VRXVBZjhwU3QxWmItSU1mcTVJR2RHaDhTY3M0NzBoWTc2MkVIby1oR3ZiS3RvVVc4UEZSQzIxc3R6dkhEcnBQSERGd09SUk9MbDdGcUJSTzQyV0p5Vm96WmdwcU95TS14eWh2MFB3ZVI5eEdUcXpzZmpJUGc2R1lWVmN4M0p2aTBmZHNFZ0JMTDFVUU5JWENOSEJ3TVpJWHUzMHk0US1hYmY2ODlJeTRJWnpabVJhb05XWEc0Z01zc0dJaHd6MEQ1dGRUdUdpUWliM3lSeGlPRkd2cjNNWTU3TnlFVUdFcUtfeUlEZEFvbVhUNzBiX3VpMkFJelBUSlcwb2RHOHZOVXFCMVhoOWk3dFRUSVV1b0lYYlNKTTRJcjRmRklqOExSZXQzMkFXYUN0NlJ2VWNhQVQ5QlJFSVpUWUI0MjNUZG1BUU5jNnFPenZqZi1P?oc=5",
@@ -195,6 +219,18 @@
       "image": "assets/data/images/85e64c42f70c59-hq.jpg"
     },
     {
+      "id": "01c72f91dd",
+      "title": "سامية جمال، أسرار من حياة فراشة السينما التي رفضت لقب راقصة على قبرها",
+      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOUUFqajE1MmpVakRZSTNtQVRJN3pzT3ZEWXEwNlN6a3BfMkxQTklOdVRrWjVPR0JURGx1ZWFWdWp2RmlPNUhXMXVIWFl5bVVSZ01qUzZUb0lmTmVwaUI1QmRPZTJNa3N5d3JVNlJaejhPdGcwMTFPR3RVb1h4djZWaFAxYThOeUp3Q0ExcWY2UktBQ3Z0UEtvLVVMcTdJV2dpWEVwdUV2amFLNEFyVXp5Nnd1dVdINDRVcm00SEQzWkxCMjU0UDlsclV5alZaY2Q1QUdPMEVmdnZZNFhrSXE5MXd2bXpKcWRsRXkyVktiSVMwN09HS2lFQm9BN2RISEVCalZuUXNsQ2x3V3F1TnQyRXA1UmNrVnVvb2hsQXZVMmkybjEwNk9WWWxyUVVlbm9yMnRuRmR5Z2pKaFV4Y0tHNlJqaEJFN0ZYOUZ3WmRvU3MwMzI0akFiX2VQTFAzeHBhUGhuOEYtZll0UzRhYWZrN1hWd1hNbEZuYzVnQ2hMWjNDeGNpcFNfZlpYVzYwTnczYzZ5UTNUdEFXREwtVTdNZk85Rmd6V2lKb3lr?oc=5",
+      "source": "",
+      "category": "film",
+      "category_label": "مشاهير",
+      "region": "arab",
+      "published": "2026-12-01T15:59:06+00:00",
+      "excerpt": "أخبار نجوم الفن العربي.",
+      "image": "assets/data/images/e480025f49fbc2-hq.jpg"
+    },
+    {
       "id": "714a0c5862",
       "title": "ماريون كوتيار تفتتح \"مراكش السينمائي\" بـ\"مانيفستو\" عن حرية الإبداع",
       "url": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxPT3dKT1ZlOE8yb0NrQVBwTndySWh3eWVaZzVmc052WVVGTzhrZk5YVDdoXzBNUDdNcWxMZXVGSjJ2Zm13SXhMbTl0WlVhTS1YMV9udm8yekloY2FNVVRRWTFyajJ0Q19YTVBDTDVaeE56SG93aGdLcTFCbU5Zc2ZXRWducDlBUnRpS1JLdTJlYTJzVElWSW9sWWFSRGJwRjNIakd6al8wMFZDZklEYkttNlRiUnpCa3dwSEZvWjZZMFZPbmVEc2tHS1F5TGdnUmhFNWRjMmw4MkJiLUxEc0U5V3kwUlFDWFhHbkNCMEliMTM3dXVSSmMwOUNBbEVQYVFXbE9PU2xzVllCVmwyVmszVUxSU3NKQ2NtN2hOaHh0MkQwUXNDTVh4Q1RralR6UDRUSlR2V2Z2MTdvSnhDZDBKX05QOHNXWDVFdGYtbEpYLW92ZUo3YmlvSzRDVFdCdzhISlk2dlZtcUR3aEFNdnRWMTNSZjNWYzlJZ1pvbEprSXpkcnR4ZGowaHFWaHlSODQ2eWhrY2NqVnJYdkl0RTZDMzN6OVhvbDJ4d29VZlk4ZXdmRm9Kc05ETXoxbG1TTl8xRUlqVHFzX3YzMDhVTGpudmZkY2xQaHZFVmdUTkFVS3VFZkpxcWlZRDI4T1pNblpoLU43NlJfaTd2cFlodlhQZTFWMTdla3p5TVJ3dGp6a1N2T1FiUHZHWktmNS1mcTl0RkNQdXloSFMxbFFlNlhPRjZoQnFjX2Voel90Ti1fc2t2MG5BS1lJU3hLczdkSGlNMkFfTk1B?oc=5",
@@ -205,6 +241,18 @@
       "published": "2026-12-01T15:46:23+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
       "image": "assets/data/images/086c18d509669c-hq.jpg"
+    },
+    {
+      "id": "68574fc3a4",
+      "title": "الدورة ال22 للمهرجان الدولي للسينما والهجرة بأكادير، بلاغ من الجمعية المنظمة",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Rd3hESnpBbnQzb0RIY21CY2poUU82OFNEOENEdU1XRTFPZXI4Z2VFdDZySVdkVTVhd2t3blIzUzFITkVwSHVEc2FGc3JHdw?oc=5",
+      "source": "",
+      "category": "film",
+      "category_label": "أفلام",
+      "region": "morocco",
+      "published": "2026-12-01T15:44:08+00:00",
+      "excerpt": "أخبار الفن والثقافة بالمغرب.",
+      "image": "assets/data/images/786a7cc7121b7e-hq.jpg"
     },
     {
       "id": "41827f11b5",
@@ -374,18 +422,6 @@
       "body": "ينظم مهرجان مكناس للمسرح دورته الخامسة بانفتاح على تجارب مسرحية من المغرب وخارجه.\n\nوتحتفي الدورة بروح الفنان نبيل لحلو.\n\nويجمع البرنامج بين التنوع الفني والوفاء لأحد أسماء المسرح المغربي."
     },
     {
-      "id": "68574fc3a4",
-      "title": "الدورة ال22 للمهرجان الدولي للسينما والهجرة بأكادير، بلاغ من الجمعية المنظمة",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91QWhBTzZXY3d1ZS02cFAxRHlsZ0V0VV91UUZrSXY4czBJTV91LXVhNVVDYzBwdGI2bzNIMnlGaUNjZ0hwUmRjTA?oc=5",
-      "source": "",
-      "category": "film",
-      "category_label": "أفلام",
-      "region": "morocco",
-      "published": "2026-12-01T14:03:38+00:00",
-      "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/786a7cc7121b7e-hq.jpg"
-    },
-    {
       "id": "2b74b0d654",
       "title": "جاسم الرميحى: حالة الحراك السينمائى بقطر تمنح فرصاً لكثير من المواهب",
       "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxNZnlSZFZSRHp1VFRRd3pvZzVaV0dEaTBzMENjMEZ1YUlTQ0FHRmRjSS1DNFpHUVloeEJfMVdIUjZLOGxGZlZ2TFZHVFhrN1ZGMUozUWExd0hRcmFGcHhSQzVrdnpYckZIalRtakVZbEc4S3c5SXBWVnlvY1ZHSGNkWlEyb1RVMlJ4R2N6bVF4NnFod2pEaW9YV2Fsd3J4bi1vM0p3dmx6anlhcWFMdEp1MjdIT25JcXpJa0lXS0Z6R3dlQlpaMVRtUGNFY3ZJNHpDdjlvaF84WmNxSm1jOWpzelg5SnFFY041OFI1R0RlVXVfMWZxZ21OUHBndGF4THAtbWhVTnl5ZDkwMUt5TG5GVTVBUXU4dV9qdzRDZ2VoX09tVDZWVzFHZFUxX2QtdlpUU2lsREhoUHlqb2Z4U2dEQXFUaEd4ZURHa09HWE9UTUdXNjVqZUlkM1dmUS1VSklvN2xCWVdhODhkTThoWFdhbTRjMVlWek9GdUpWYUo1RFMwT08tZklQRGNXREtNMUdnQUt1WUhZQzVIbVRIckl2enZWa3VVYWFibUVuUTQ1cjNBN25BY0MtYWZ3YllOdjNGMFA3UEhYbUo3QWJ6Q3FNSktMbUwzSmNSMWZtSmdPOUFuLTdjd0RGWnpBbkxnRkJUZTVsRC130gHwA0FVX3lxTE9nbXp5cm9aTS1kbnNJRUpWMUpDWUdUNFRsQ2Vzb1p3RjNrRWoyek9LdW03NnBtSGZvQWJkS1B2cm9FaTBjdzNnd0xsZ00xX09rTlRTT01oeklDcnlMQkVreDJsZGgyOFNNNkVlc2RWNGlXVk82WVN3c0VvdFRfc2V0dWhYbTZ3cjctS3NaX0R4MTVpU1pqTW92bXpjZXVkWEJDV09DMGdrR2EybHZVTTNxX3l5VEtHZlA0ZEc4X0ViYy1CVjBVNDZDRGZKQktiZzBnV1RNbVRROWdxUVdaZUVGX2FWTkVZOVJZaFhlYVBhREtoQktvempsRjlsc2I5bE8zazZhM255eTBMclJMSHBmR1ZuMGo1MmZMT3REbVMyYXRsZzAydjAtRXZoVXlLdFpKM1NDYmRLU2lQRlZ2UW1odnN2R185QjJSQ3ZzQ3dNUlFiNlpqWlVOOTZCVTVvc3hlU250TlhwVDduaHBLaDlUaDRvSTlwMllVREJ2MG1yc01OSUVxUXcyZEhqaWlIQ2o1aktSdklNei1NU1pQSTltZ2NaLUsxVGllUlNNNVR6bkFWS2lmN0xMT3BTdVFHYTF3akdMZTdvd0h2c2ZfdlRpNlN2dDdNeE5QS2hlZU03S2RBSEVVZHBxd1h3ZnVyakI?oc=5",
@@ -399,6 +435,30 @@
       "body": "قال جاسم الرميحي إن حالة الحراك السينمائي في قطر تمنح فرصا لكثير من المواهب.\n\nويعكس هذا الرأي اهتماما متزايدا بالسينما في البلاد.\n\nويرى أن هذا الحراك يفتح المجال أمام الأجيال الجديدة من الموهوبين."
     },
     {
+      "id": "416d15d31c",
+      "title": "طنجة تحتضن الدورة 26 للمهرجان الوطني للفيلم من 26 مارس إلى 3 أبريل 2027",
+      "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxPU1NfRTdZbk9TaU5MeTFQeXFab2pHRTlKakxzVE5JbWhBSU96clVBUXM4eDJkOFVBa1piRjBUUmJSMll0ZC0wMy1HMUZtV2MxMEEwLVc0N2w2MGxmQXlXVUZaMXJ0OXFZMVhpY1V3a2Z3RTdXMzA3UUdOanN4NVpVS21jNWdzTG95SWpjeThWWHlJeWFQUEh4Qm1iRHdKeE1Wd3haeDZUNUhSWFBDYmZWZjdObkZUOVROM0R0OHJfbG8yeG9pem9mRFV2ckRCTUNERHFJTTFCUTJmdFV2a0gtbGRXSTd4T1Y3M3RtSUtTcHpOaVZHOGNCVXBtWWF4TTJ5VF9JUjhWM3h0czJwd25PRWlfUWgxQXBjSGxSMGVsVUR4cm9QclhTVEJ3NS1GTGxXdmJOTHBXTnJzUnlqbmR5NWJrYTByM3Btb08tcmxQakpQNThSd3ZLbUNVNi1RRW1SZVFITl9oVkVkajl2N2tPTThTQ0tzSXE3Zk1vSUxQd0k4UHJwNW1WbElYZW4tWUtGalNZRGNiR2JsMXU1LW5aa2k1Q1RvTS1fbkNZcjZyTDlfZkJ3YkQ2ZnJPNUxEZno1a3hsNzR6SFV5am4tbmNXYWxRUmhnNzdTRTgydEtUVXpVRWxjYmFDSkNtaWFrVWw0c1JfTWxCTUM?oc=5",
+      "source": "",
+      "category": "film",
+      "category_label": "أفلام",
+      "region": "morocco",
+      "published": "2026-12-01T13:33:00+00:00",
+      "excerpt": "أخبار الفن والثقافة بالمغرب.",
+      "image": "assets/img/hero-stage.jpg"
+    },
+    {
+      "id": "47b171cc37",
+      "title": "مسرح رياض السلطان بطنجة يكشف عن برنامج دجنبر 2026 ويختتم العام بعروض مسرحية وموسيقية متنوعة",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBaOXYyZkExMFY3YmI0c3ZQT3YyV0U2cFdUNFQ4TFM1c25wT1hRZGtuZmc5bkpqSTM0X3VSbkVFNldmQQ?oc=5",
+      "source": "",
+      "category": "theater",
+      "category_label": "مسرح",
+      "region": "morocco",
+      "published": "2026-12-01T13:30:59+00:00",
+      "excerpt": "أخبار الفن والثقافة بالمغرب.",
+      "image": "assets/img/hero-ballet.jpg"
+    },
+    {
       "id": "9e967c169d",
       "title": "مسرح محمد الخامس يحتضن حفل تخرج الفوج 36 للمعهد العالي للفن المسرحي والتنشيط الثقافي",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5nMVJENXhPbG9TejBod1VLX0d5YW5xS18tRkp4WGdiS29iamFkLXZBUnhmWHNOeXlMRDcxZ2x6VENJTUE?oc=5",
@@ -410,18 +470,6 @@
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
       "image": "assets/data/images/c3f4f5ac1f7cf3-hq.jpg",
       "body": "يحتضن مسرح محمد الخامس حفل تخرج الفوج السادس والثلاثين للمعهد العالي للفن المسرحي والتنشيط الثقافي.\n\nويُعد الحفل محطة للاحتفاء بخريجي المعهد.\n\nويأتي في سياق الاهتمام بتكوين أجيال جديدة من الفنانين."
-    },
-    {
-      "id": "0260bf12e4",
-      "title": "مهرجان مكناس للمسرح يستعد لإطلاق دورته الخامسة بمشاركة أزيد من 12 عرضا وتكريم روح الراحل نبيل لحلو",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQQTRpZ0ZXcDlfclRtQzIyWkxrbUljU0pEc3VTU3hNQUpxY2pONUFkRGZkZHIwNmh6WTVkUC1CZzQtYlcyUkxBNU5lQjUyaFFsWjIzckNUNlAxSDVGWTBtNVhtT0tzSHFIM2hjM2kxSTJXa1FOZTdrUXdvZlRGWlQ2dndudXhYMjA2LS11SWFFdkVXMTBsMGMtOXFKUXBmTWtiU3R2dVNnMnJsUWtlREV3NEQ5bXN6cG5CeEx5b1RqNU5lc2tzRWVXWXg1Ml9rbm91YXNCTUZFaW5zZldvVVFUOGZwVlRZSEJETTZRQW1UbmpLNlJ4LVB2TEwzWHlUZkZjZ1gzdXRGWkNuakh2VjlNVW5FWXc3Z3NMOWxyaXFRY3QwSVU4OF9KcTBBcXlHc1RWUm9TTTZUWi1NMzQxUVBQaWpB?oc=5",
-      "source": "",
-      "category": "theater",
-      "category_label": "مسرح",
-      "region": "morocco",
-      "published": "2026-12-01T13:10:14+00:00",
-      "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/8e4adaa7a06316-hq.jpg"
     },
     {
       "id": "c3176f2beb",
@@ -448,18 +496,6 @@
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
       "image": "assets/data/images/5c8c3728e98c73-hq.jpg",
       "body": "فاز نصر سامي بالجائزة الثانية في مسابقة تأليف النص المسرحي.\n\nوجاء فوزه عن نص يمتد من \"الناظرون إلى النجوم\" إلى \"برج طيبة\".\n\nويُعد هذا التتويج إضافة إلى مسيرته في الكتابة المسرحية."
-    },
-    {
-      "id": "834c1c32ec",
-      "title": "المعهد العالي للفن المسرحي يتوج مسار الفوج السادس والثلاثين بحفل تخرج بالرباط",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lYnBvVFdfR2c1dTBMUTJfc1d6anFCWUItRklJMC1NX1YtTGh4dWFsYklOcFlxSl9UZGp2YklMVXhWMXk1S0tIQmlhTDNqRE04UEh6ZnRB?oc=5",
-      "source": "",
-      "category": "theater",
-      "category_label": "مسرح",
-      "region": "morocco",
-      "published": "2026-12-01T12:20:29+00:00",
-      "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/d754766a062dd0-hq.jpg"
     },
     {
       "id": "be8fea073f",
