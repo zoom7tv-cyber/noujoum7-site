@@ -37,6 +37,27 @@ except ImportError:
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "assets", "data", "news.json")
 IMG_DIR = os.path.join(ROOT, "assets", "data", "images")
+CREDITS_PATH = os.path.join(ROOT, "assets", "data", "image_credits.json")
+BOT_UA = "Nojoum7TV-newsbot/1.0 (contact: nojoum7tv@gmail.com)"
+# Regle: aucune image sans credit. CREDITS = {chemin_image_locale: "nom du credit"}
+try:
+    with open(CREDITS_PATH, encoding="utf-8") as _fh:
+        CREDITS = json.load(_fh) or {}
+except Exception:
+    CREDITS = {}
+
+def save_credits():
+    os.makedirs(os.path.dirname(CREDITS_PATH), exist_ok=True)
+    with open(CREDITS_PATH, "w", encoding="utf-8") as fh:
+        json.dump(CREDITS, fh, ensure_ascii=False, indent=1, sort_keys=True)
+
+def host_of(url):
+    try:
+        h = (urllib.parse.urlparse(url).hostname or "").lower()
+        return h[4:] if h.startswith("www.") else h
+    except Exception:
+        return ""
+
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0 Safari/537.36"
 
 ARABIC_QUERIES = [
@@ -90,6 +111,7 @@ CATEGORY_LABELS = {
     "tv": "تليفزيون", "film": "أفلام", "theater": "مسرح",
     "music": "موسيقى", "mix": "ميكس",
 }
+PLACEHOLDER_IMAGE = "assets/img/placeholder.svg"
 PLACEHOLDER_IMAGES = {
     "tv": "assets/img/placeholder.svg",
     "film": "assets/img/placeholder.svg",
@@ -286,8 +308,9 @@ def search_image_url(title):
         query = " ".join(query.split()[:9])
     key = hashlib.md5(query.encode("utf-8")).hexdigest()[:14] + "-hq"
     existing = os.path.join(IMG_DIR, key + ".jpg")
-    if os.path.exists(existing):
-        return "assets/data/images/" + key + ".jpg"
+    rel = "assets/data/images/" + key + ".jpg"
+    if os.path.exists(existing) and CREDITS.get(rel):
+        return rel
 
     url = "https://www.bing.com/images/search?" + urllib.parse.urlencode({
         "q": query, "setlang": "ar", "cc": "MA",
@@ -307,21 +330,90 @@ def search_image_url(title):
 
     attempts = []
     for data in candidates[:4]:
+        origin = host_of(data.get("purl") or "") or host_of(data.get("murl") or "")
+        if not origin:
+            continue
         if data.get("murl"):
-            attempts.append(data["murl"])
+            attempts.append((data["murl"], origin))
         if data.get("turl"):
-            attempts.append(data["turl"] + "&w=1200&h=800")
+            attempts.append((data["turl"] + "&w=1200&h=800", origin))
 
-    for image_url in attempts[:6]:
+    for image_url, origin in attempts[:6]:
         try:
             blob = fetch(safe_url(image_url), timeout=20)
             if save_image(blob, existing):
-                return "assets/data/images/" + key + ".jpg"
+                CREDITS[rel] = origin
+                return rel
         except Exception as exc:
             print("  ! صورة: %s" % str(exc)[:60], file=sys.stderr)
             continue
     return None
 
+
+COMMONS_TERMS = {
+    "tv": "television studio", "film": "cinema film festival", "theater": "theatre stage",
+    "music": "concert stage", "mix": "red carpet event",
+}
+OK_LICENSES = ("cc0", "public domain", "pd", "cc by", "cc-by")
+
+def commons_fallback(title, category):
+    """Image libre (Wikimedia Commons) avec credit exact; None si rien de sur."""
+    term = COMMONS_TERMS.get(category, "culture event")
+    url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
+        "action": "query", "format": "json", "generator": "search", "gsrsearch": term + " filetype:bitmap",
+        "gsrnamespace": 6, "gsrlimit": 30, "prop": "imageinfo", "iiprop": "url|extmetadata|size",
+        "iiurlwidth": 1200,
+    })
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": BOT_UA})
+        data = json.loads(urllib.request.urlopen(req, timeout=25).read().decode("utf-8"))
+    except Exception as exc:
+        print(" ! commons: %s" % str(exc)[:60], file=sys.stderr)
+        return None
+    cands = []
+    for page in (data.get("query", {}).get("pages", {}) or {}).values():
+        info = (page.get("imageinfo") or [{}])[0]
+        meta = info.get("extmetadata") or {}
+        lic = (meta.get("LicenseShortName", {}).get("value") or "").strip()
+        if not lic or not lic.lower().startswith(OK_LICENSES) or re.search(r"(^|[\s-])(nc|nd)([\s-]|$)", lic.lower()):
+            continue
+        if (info.get("width") or 0) < 1200 or not info.get("thumburl"):
+            continue
+        artist = re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value") or "").strip()
+        artist = html.unescape(re.sub(r"\s+", " ", artist))[:60] or "auteur inconnu"
+        cands.append((info["thumburl"], "Wikimedia Commons / %s (%s)" % (artist, lic)))
+    if not cands:
+        return None
+    n = int(hashlib.md5(title.encode("utf-8")).hexdigest(), 16)
+    for k in range(len(cands)):
+        thumb, credit = cands[(n + k) % len(cands)]
+        key = "cm-" + hashlib.md5(thumb.encode("utf-8")).hexdigest()[:12]
+        rel = "assets/data/images/" + key + ".jpg"
+        dest = os.path.join(IMG_DIR, key + ".jpg")
+        try:
+            if os.path.exists(dest) or save_image(urllib.request.urlopen(urllib.request.Request(thumb, headers={"User-Agent": BOT_UA}), timeout=25).read(), dest):
+                CREDITS[rel] = credit
+                return rel
+        except Exception:
+            continue
+    return None
+
+def ensure_credit(item, with_images=True):
+    """Chaque article doit avoir une image creditee, sinon image neutre sans credit."""
+    img = item.get("image") or ""
+    if img.startswith("http"):
+        item["image_credit"] = host_of(img)
+        return
+    if img.startswith("assets/data/images/") and CREDITS.get(img) and os.path.exists(os.path.join(ROOT, img)):
+        item["image_credit"] = CREDITS[img]
+        return
+    new = None
+    if with_images:
+        new = search_image_url(item["title"]) or commons_fallback(item["title"], item.get("category", "mix"))
+    if new and CREDITS.get(new):
+        item["image"], item["image_credit"] = new, CREDITS[new]
+    else:
+        item["image"], item["image_credit"] = PLACEHOLDER_IMAGE, ""
 
 def collect(days, with_images=True, limit=60, rewrite=True, no_links=False):
     seen = set()
@@ -415,7 +507,7 @@ def collect(days, with_images=True, limit=60, rewrite=True, no_links=False):
             if not item["image"]:
                 item["image"] = search_image_url(item["title"])
             if not item["image"]:
-                item["image"] = PLACEHOLDER_IMAGES[item["category"]]
+                item["image"] = PLACEHOLDER_IMAGE
             if index % 10 == 0:
                 print("  ... صور: %d/%d" % (index + 1, len(items)), file=sys.stderr)
             time.sleep(0.12)
@@ -471,13 +563,16 @@ def main():
         old_image = old_item.get("image", "")
         if (item.get("image", "").startswith("assets/img/")
                 and old_image.startswith("assets/data/images/")
-                and os.path.exists(os.path.join(ROOT, old_image))):
+                and CREDITS.get(old_image)
+            and os.path.exists(os.path.join(ROOT, old_image))):
             item["image"] = old_image
     # أخبار فيها نص (body) أو علامة manual تبقى حتى لو غابت من RSS
     new_ids = {i["id"] for i in items}
     kept = [p for p in previous if (p.get("body") or p.get("manual")) and p.get("id") not in new_ids]
     if kept:
         items = sorted(items + kept, key=lambda x: x["published"], reverse=True)
+    for item in items:
+        ensure_credit(item, with_images=not args.no_images)
     payload["items"] = items
     payload["count"] = len(items)
 
@@ -485,6 +580,7 @@ def main():
     with open(tmp, "w", encoding="utf-8") as fh:
         json.dump(payload, fh, ensure_ascii=False, indent=2)
     os.replace(tmp, OUT)
+    save_credits()
 
     print("تم تحديث %d خبراً عربياً في %s" % (len(items), OUT))
     for item in items[:6]:
