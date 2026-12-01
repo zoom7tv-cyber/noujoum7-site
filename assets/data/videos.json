@@ -1,0 +1,77 @@
+{
+  "updated_at": "2026-11-30T16:00:00+00:00",
+  "count": 6,
+  "items": [
+    {
+      "id": "ve4973cf73",
+      "title": "«مانساك».. الكليب الرسمي الجديد لرضوان برحيل",
+      "excerpt": "الفيديو الرسمي للأغنية التي طرحها الفنان على قناته في يوتيوب، بألحانه وكلمات محمود برحيل.",
+      "video_url": "https://www.youtube.com/watch?v=3X1ziCrGVBs",
+      "category": "music",
+      "category_label": "موسيقى",
+      "region": "morocco",
+      "published": "2026-11-30T16:00:00+00:00",
+      "news_id": "5e4973cf73",
+      "artist": "رضوان برحيل"
+    },
+    {
+      "id": "v0c1e05318",
+      "title": "«مسلم» يقدم كليب «CAGOULE» الرسمي",
+      "excerpt": "الفيديو الرسمي للأغنية الجماعية التي أنجزها مسلم لتكون جنريك الفيلم المغربي «CAGOULE».",
+      "video_url": "https://www.youtube.com/watch?v=kNjRXGefflE",
+      "category": "music",
+      "category_label": "موسيقى",
+      "region": "morocco",
+      "published": "2026-11-30T15:00:00+00:00",
+      "news_id": "d0c1e05318",
+      "artist": "مسلم"
+    },
+    {
+      "id": "v9585f72f8",
+      "title": "حاتم عمور وهبة الناجي في «شيبتيني»",
+      "excerpt": "فيديو كلمات «شيبتيني»، العمل الجديد الذي يجمع حاتم عمور بهبة الناجي.",
+      "video_url": "https://www.youtube.com/watch?v=zDPIDVyTG28",
+      "category": "music",
+      "category_label": "موسيقى",
+      "region": "morocco",
+      "published": "2026-11-30T14:00:00+00:00",
+      "news_id": "89585f72f8",
+      "artist": "حاتم عمور"
+    },
+    {
+      "id": "vb87701987",
+      "title": "ديو الداودي وبنشليخة في «عيطة ركوب الخيل»",
+      "excerpt": "لقطة الديو الذي جمع عبد الله الداودي بمنال بنشليخة في الحلقة الأولى من «عيطة بلادي».",
+      "video_url": "https://www.youtube.com/watch?v=p3_BdM531fQ",
+      "category": "music",
+      "category_label": "موسيقى",
+      "region": "morocco",
+      "published": "2026-11-30T13:00:00+00:00",
+      "news_id": "cb87701987",
+      "artist": "عبد الله الداودي ومنال بنشليخة"
+    },
+    {
+      "id": "vea790d1d8",
+      "title": "حفل اختتام مهرجان مراكش الدولي للفيلم",
+      "excerpt": "تسجيل حفل اختتام الدورة 23 الذي توج فيه «بيت الريح» بالنجمة الذهبية.",
+      "video_url": "https://www.youtube.com/watch?v=rVp3RC_ggtM",
+      "category": "film",
+      "category_label": "أفلام",
+      "region": "morocco",
+      "published": "2026-11-30T12:00:00+00:00",
+      "news_id": "aea790d1d8"
+    },
+    {
+      "id": "v5c4fe4042",
+      "title": "سام هيوغان ينضم إلى «The Hunt for Gollum»",
+      "excerpt": "فيديو عن انضمام سام هيوغان رسميا إلى فريق فيلم «The Hunt for Gollum».",
+      "video_url": "https://www.youtube.com/watch?v=E7oLl9uFwI0",
+      "category": "film",
+      "category_label": "أفلام",
+      "region": "arab",
+      "published": "2026-11-30T11:00:00+00:00",
+      "news_id": "05c4fe4042",
+      "artist": "سام هيوغان"
+    }
+  ]
+}
