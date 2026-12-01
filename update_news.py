@@ -91,11 +91,11 @@ CATEGORY_LABELS = {
     "music": "موسيقى", "mix": "ميكس",
 }
 PLACEHOLDER_IMAGES = {
-    "tv": "assets/img/news-regie.jpg",
-    "film": "assets/img/hero-stage.jpg",
-    "theater": "assets/img/hero-ballet.jpg",
-    "music": "assets/img/video-concert.jpg",
-    "mix": "assets/img/news-event.jpg",
+    "tv": "assets/img/placeholder.svg",
+    "film": "assets/img/placeholder.svg",
+    "theater": "assets/img/placeholder.svg",
+    "music": "assets/img/placeholder.svg",
+    "mix": "assets/img/placeholder.svg",
 }
 
 
