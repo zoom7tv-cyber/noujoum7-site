@@ -1,7 +1,7 @@
 name: hourly-news
 on:
   schedule:
-    - cron: "6 * * * *"
+    - cron: "0 * * * *" # toutes les heures; GitHub ne garantit pas la minute exacte (retards possibles)
   workflow_dispatch:
 
 permissions:
