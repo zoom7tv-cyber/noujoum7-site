@@ -22,6 +22,6 @@ jobs:
         run: |
           git config user.email "contact@nojoum7.com"
           git config user.name "noujoum7-bot"
-          git add assets/data/news.json assets/data/images
+          git add assets/data/news.json assets/data/image_credits.json assets/data/images
           git diff --cached --quiet || git commit -m "Hourly news update"
           git push
