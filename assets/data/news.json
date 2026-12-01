@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-01T22:46:36.174582+00:00",
-  "count": 71,
+  "updated_at": "2026-12-01T23:36:00.430151+00:00",
+  "count": 72,
   "items": [
+    {
+      "id": "6cf3669d4e",
+      "title": "طنجة تحتفي بتراثها الموسيقي في اختتام الدورة الأولى للمهرجان الوطني للموسيقى التراثية",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPa2xvcGJKX1U4anhsWHAzMTR3cDVCRFM4NmZfU3RQbUktN0lDZ3JfZ2ZwcEF1ZUtyZjBiRXprSGp3cTNQTkRJS3doQ3dGVDNod25tY0dvRGdVT3hUTEFxT180bWZqUVRkUXIyRUFtQkQ2NlFRMW1QaVl2REFCU3VXajNfUXFvaDVzVU45NER0NnpNLTVkX0NTOHhxMml2VWpJM21QTEtMTHNXS0ZHdGtEbjhOdFpyWmxjWjF3aktIM2hmMHFvM1JsRkFVT1lySXVfSjQ1c1hUWEhFeFpTUnpYd3ZpVmF4dlY2YnZzNmhoRDRQdGZnN3RxSDF0dFY5Z0NUMFFlVEt3NE5oSWhZUUc5Q3pxNGkxTDhqN1diMzhxSjEwdXlWRGhjSklZYVcyZ2VocnlvbWotbWdKQWlIbS05WGpCX1EtTjFSWkdWOA?oc=5",
+      "source": "",
+      "category": "music",
+      "category_label": "موسيقى",
+      "region": "morocco",
+      "published": "2026-12-01T23:01:26+00:00",
+      "excerpt": "أخبار الفن والثقافة بالمغرب.",
+      "image": "assets/data/images/cm-e6c16c879f54.jpg",
+      "image_credit": "Wikimedia Commons / Daniel Schwen (CC BY-SA 4.0)"
+    },
     {
       "id": "00bf93a92b",
       "title": "صوت مغربي من السبعينيات يقتحم عالم \"جي تي إيه 6\" عبر أغنية \"الزمان صعيب\"",
@@ -12,7 +25,8 @@
       "region": "morocco",
       "published": "2026-12-01T22:36:47+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/img/placeholder.svg"
+      "image": "assets/data/images/cm-3a6524aa6f42.jpg",
+      "image_credit": "Wikimedia Commons / Unknown or not provided Retouched by Mmxx (Public domain)"
     },
     {
       "id": "bdb4fac294",
@@ -24,7 +38,21 @@
       "region": "morocco",
       "published": "2026-12-01T22:27:00+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/img/placeholder.svg"
+      "image": "assets/data/images/cm-04f5171b4f5c.jpg",
+      "image_credit": "Wikimedia Commons / Harrison Keely (CC BY 4.0)"
+    },
+    {
+      "id": "3978813917",
+      "title": "محمد نجم: وعود بعوائد 80% تسحب مدخرات المصريين إلى قنوات غير رسمية",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOWEtCTEgzZGVXY3ZJWXprajQtX2RHaVlWbkR2N0F6TzBvLTAydjZxWjVRVzlScHd1ZDN0aVFLenc0bmFhaWpMYkE5Vm82eUNXejY0c1NQQVc1R2xXTFZWYnVHa1d2ZWdadzRqSkVSbEd6LTRXMWxLbVB6eGNDbEZqV1VtVXc5NURzN2p3S2VZdDdZMkpCd210XzhqSFNEQ2w3SldnSnJSNmdUSjhnS2pndHRMZjVMMHMxelBOSktrTUVCQV91RDZXd1E4Snp4SkJkX1plNE1hS0tZTm4yWHRZRFM4ZVVIbkgzQW5OenBIWEM5aVB6WVFuYWh2WWRzYUZUMHA5cTFvR1RfVlZhLTB5RmxsdkFHSUozLTZFYTFEMlk4dUt5cWV6YjlQMDdkejl3?oc=5",
+      "source": "",
+      "category": "mix",
+      "category_label": "مشاهير",
+      "region": "arab",
+      "published": "2026-12-01T21:54:08+00:00",
+      "excerpt": "أخبار نجوم الفن العربي.",
+      "image": "assets/data/images/cm-a59fb129b36d.jpg",
+      "image_credit": "Wikimedia Commons / Filmmaker Jose Escamilla (CC0)"
     },
     {
       "id": "901629fd05",
@@ -36,19 +64,8 @@
       "region": "morocco",
       "published": "2026-12-01T21:53:06+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/img/placeholder.svg"
-    },
-    {
-      "id": "f57980d009",
-      "title": "بغداد تستقطب نجوم الغناء",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZYVFEVUlqRjlsX2lfU2VTSXl3dzAtdVExUUsybVBfSG5WbVNCdk9UdDJFc3B1X25ZVDRFMjNLbzhHRGRrcVow?oc=5",
-      "source": "",
-      "category": "music",
-      "category_label": "مشاهير",
-      "region": "arab",
-      "published": "2026-12-01T21:08:53+00:00",
-      "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/img/placeholder.svg"
+      "image": "assets/data/images/cm-f926c828cc96.jpg",
+      "image_credit": "Wikimedia Commons / Bryan Berlin (CC BY-SA 4.0)"
     },
     {
       "id": "2dd4faaf4c",
@@ -60,7 +77,8 @@
       "region": "arab",
       "published": "2026-12-01T20:52:55+00:00",
       "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/2dd4faaf4caaa5-hq.jpg"
+      "image": "assets/data/images/2dd4faaf4caaa5-hq.jpg",
+      "image_credit": "etbilarabi.com"
     },
     {
       "id": "43e401dcdb",
@@ -72,7 +90,21 @@
       "region": "morocco",
       "published": "2026-12-01T20:05:00+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/f6f283d5d272de-hq.jpg"
+      "image": "assets/data/images/f6f283d5d272de-hq.jpg",
+      "image_credit": "elbalad.news"
+    },
+    {
+      "id": "553aa5c21f",
+      "title": "الإصابات تضرب نجمات الفن بالتزامن مع تصوير مسلسلات رمضان 2027",
+      "url": "https://news.google.com/rss/articles/CBMigAVBVV95cUxOWFZiY0c3emUwaVhqLW91ME9XR01tTU9SV2lvcW9hVU9LV3VXYlgwei03M3hsdjR5VG5nUmZjWTNrSnVrUnJfNDlDOE9POUJIUXBYRXQ3WXJPT0htUXU5MXBMV2pIT1FRSjBCZEJUcklCMURNV2tZTHhrY1NEaUh6UC1mYndYMXVhZTlvZEZ6Qjgtc09tV0FlaWQ0bGtXOXZ6dUZJMXJBUDNaeHIxUlZXbjZDTXdsWU5QOExjQVJIVzZUT080N3lZWk5pSE1NNzE3M09sVUNDZllLTlhibjBCY3FzcVhNS0dJNlNkamJHaEljeGwyVUFQY2N2Tm5VUzdBM3VKTVJGR0JkcEpGbkFvVlYzUlFWWFJ1eWxxbHhmck9ENG5oY1BWM0xON0p2YmR5U3VyTG41R1IyNDFyWjhxUUdYTEhVdVI5VUJXSUZkX0t5X2JZSlV0REN4MG5Gd3hTT0p2dl9KWGd4dWFHOV9kRFJFNVpsZG5BcjFzUTVUNUdWVjZyVUxZLXNjOVRHOGtJZEYyN2ZCWVNsLWFIVjV1TUdkNTB4bW1wOG4tNWt6SFg0XzlkYlpYX0lCNHpMRi0zNHdOMzlscmpFRnIzU0Y3eEt6dGs1WXJNOWpFc2FzbWVPTHczbnk3b0E1VG5WT0Q4bExPVXpFczVialdLRGp3bEdGZDhFU3VmY001SUF2Vk1jUmNOYnZfR2tLdjYzamhtTHZNdUpCWDJMRjlLRC1NZGw2QnFOVm9QTVlyaTJ0TlZGMmpNWlNWUDk4cXlWUWZTNkE1SjRuZ0NKdTFrU19Rbkl4OHFNTm5fVElnSGl4WmlwczBZVDVCQTRMbktHbUFp?oc=5",
+      "source": "",
+      "category": "tv",
+      "category_label": "مشاهير",
+      "region": "arab",
+      "published": "2026-12-01T19:55:37+00:00",
+      "excerpt": "أخبار نجوم الفن العربي.",
+      "image": "assets/data/images/cm-b0b82d8dc5d7.jpg",
+      "image_credit": "Wikimedia Commons / Andrew Jameson (CC BY-SA 4.0)"
     },
     {
       "id": "5d8238799e",
@@ -84,7 +116,8 @@
       "region": "morocco",
       "published": "2026-12-01T19:34:03+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/img/placeholder.svg"
+      "image": "assets/data/images/cm-3fb2b703998f.jpg",
+      "image_credit": "Wikimedia Commons / Dosseman (CC BY-SA 4.0)"
     },
     {
       "id": "73a0cb5adc",
@@ -96,7 +129,21 @@
       "region": "morocco",
       "published": "2026-12-01T19:28:52+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/b40742c6465413-hq.jpg"
+      "image": "assets/data/images/b40742c6465413-hq.jpg",
+      "image_credit": "aldar.ma"
+    },
+    {
+      "id": "00fcea8037",
+      "title": "نجم كولومبيا بعد هدفه القاتل أمام مصر: واجهنا خصمًا صعبًا لا يتوقف عن المحاولة",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RaENWc1Y3T0ZSSGtCZ19jRVU4R19oZzdnbjZqLTB3V0xkTGtHRnVoVmJzeFU3MHhiUlhkeTllejNJZ1EtZkNsUGVXOGRMRWpycHNr?oc=5",
+      "source": "",
+      "category": "mix",
+      "category_label": "مشاهير",
+      "region": "arab",
+      "published": "2026-12-01T19:03:22+00:00",
+      "excerpt": "أخبار نجوم الفن العربي.",
+      "image": "assets/data/images/930c45f3e364ac-hq.jpg",
+      "image_credit": "almasryalyoum.com"
     },
     {
       "id": "ba54034a85",
@@ -108,7 +155,8 @@
       "region": "arab",
       "published": "2026-12-01T19:00:32+00:00",
       "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/abef4a60b4a04a-hq.jpg"
+      "image": "assets/data/images/abef4a60b4a04a-hq.jpg",
+      "image_credit": "youlyou.com"
     },
     {
       "id": "0da7407afb",
@@ -120,7 +168,8 @@
       "region": "arab",
       "published": "2026-12-01T18:51:03+00:00",
       "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/5877c645774719-hq.jpg"
+      "image": "assets/data/images/5877c645774719-hq.jpg",
+      "image_credit": "sollywood.com.sa"
     },
     {
       "id": "5024e6d56e",
@@ -132,7 +181,8 @@
       "region": "arab",
       "published": "2026-12-01T17:53:18+00:00",
       "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/ecc3d236b22e5a-hq.jpg"
+      "image": "assets/data/images/ecc3d236b22e5a-hq.jpg",
+      "image_credit": "mz-mz.net"
     },
     {
       "id": "a4607acbb5",
@@ -144,7 +194,21 @@
       "region": "arab",
       "published": "2026-12-01T17:43:00+00:00",
       "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/c48ef0e74fe463-hq.jpg"
+      "image": "assets/data/images/c48ef0e74fe463-hq.jpg",
+      "image_credit": "aladabia.net"
+    },
+    {
+      "id": "85de419240",
+      "title": "الإدانات الأخلاقية لسلوك بعض الفنانين المصريين تطال الفن",
+      "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxOd3QtdGNnN2J4VUZhQ3h1TDdkMHhEQWRadlF5NnYyVkhWSGc5MjQwYW1LOERPMTR2RW9vMVhSMmd0YzhpMXR3TXpwN1BacHItYzhQTHp0T3FPVUw4U2U4R3M0NE5tV3V6eDBKb1FVUloxZjBfdWxDaEYzbjRqZzJDX2JXdWR6UHhQSklVWWxZY0VvRFQ0M3EzWl94cWlHLVZNd2F1VnJOTlNmNDJ2Y25KMDR1aFlDb2loWGs1TFBqeXdkeEhoOGRpMWdEbUV6U2NrazVzQlVqcDdEWE1OU3A4N253bFFuWU9iTjdaZUZfY1Q1SVBBZm9RZ0dPNkR5MXp1Q1Exa1kyb1A4X0hNbDgxVHBJYUdXcnBkNUpLb0thYlZ2ZzVzby10b2pra0pjdkhmTGp6NFFkLXJtRmV1UDBMc1doSGlvUFRuaWd3bGZXdVpsYWV1RHZMdDF3WU5nWlMxRGxBU2dfc3llR0x3amNTU0EtSFl3cmotQUZ5U3FtSy0tMWJKcFF1V2dnbGMxRnd2bl84Z0g3SGoyMFJlVGluTXdoWmNVMGVtZ1QxSGZVeGJoNlZBRlBZanBuVXg2S2lDWm00YU9Tb0Q3c2R3R211Rzh6eDY2bjJMMEpDRElveXNadkxjR0RteTJ5blZUWkFiZFFEWlhTT290aTNyNzFtelNSRXZxeW9ycE9lcFhKd05TXy1BbnVCQVR4M3ptdzRpWDlqOXhmdDQ3Z3hO?oc=5",
+      "source": "",
+      "category": "mix",
+      "category_label": "مشاهير",
+      "region": "arab",
+      "published": "2026-12-01T17:39:55+00:00",
+      "excerpt": "أخبار نجوم الفن العربي.",
+      "image": "assets/data/images/85de419240a44f-hq.jpg",
+      "image_credit": "aawsat.com"
     },
     {
       "id": "c844b4eff3",
@@ -156,7 +220,8 @@
       "region": "arab",
       "published": "2026-12-01T17:26:38+00:00",
       "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/2bcc34884e57a6-hq.jpg"
+      "image": "assets/data/images/cm-fa4d4419b213.jpg",
+      "image_credit": "Wikimedia Commons / Time Business (CC BY-SA 4.0)"
     },
     {
       "id": "9793844ad4",
@@ -168,7 +233,8 @@
       "region": "morocco",
       "published": "2026-12-01T17:17:26+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/6a025e0b85d557-hq.jpg"
+      "image": "assets/data/images/6a025e0b85d557-hq.jpg",
+      "image_credit": "alyaoum24.com"
     },
     {
       "id": "22ecad56df",
@@ -180,7 +246,8 @@
       "region": "morocco",
       "published": "2026-12-01T17:15:02+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/66181c1ae6801f-hq.jpg"
+      "image": "assets/data/images/66181c1ae6801f-hq.jpg",
+      "image_credit": "aawsat.com"
     },
     {
       "id": "938fd0f9dc",
@@ -192,7 +259,21 @@
       "region": "arab",
       "published": "2026-12-01T16:47:50+00:00",
       "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/938fd0f9dcb62a-hq.jpg"
+      "image": "assets/data/images/938fd0f9dcb62a-hq.jpg",
+      "image_credit": "rosaelyoussef.com"
+    },
+    {
+      "id": "8eea271a4e",
+      "title": "منها \"كامل العدد 4\" و\"عيون\" و\"طاهر المصري\"، . 6 مسلسلات خرجت من موسم رمضان 2027 | خبر",
+      "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxOTE54NzVHa1M1ZDJ6VHBBakZxWWp6Sjdmc1NUcEEteUx3b2FzRDEtVkNsak01dUVlaUUzbWppd21YM1pxU0M3Q2F4V19aT042UWpDNUdHUEROdTBjNWVYcU05a1BCVjRnc3pMSm5wWHZieDVCMkFaMnVILWhpQ2F5YUhCb2FLb0NzV1VhNU95RUQ3TXFKVEJlbUN4MGdtd08yTnZSeHNQT2tqTmlpRmFsd3hSRjA1NjNPZ2wtM3NMV0U3eW5ZRC1HM3dEbGY3RDd3aG5uV25mbERkVUQ1aDd1V0tyY2YtemJkREJYaXIxa25YMlhwQ1lUb3JOU0g3aWJMRGhOQ1RiQW1iNm5YR05IalcxNnBYZVVVeG1FT3JFeHhBRTNua2RoN09sSTBIUTJhWF9sTnJZemdacFlnbTRrX214Y3F1SnFkRzlqYkRfeTRmNVJOalJWYjVvY1hhN0lJWFpuM3kyRDVTdEMxYjNRRWxYSHdEdHBWdnBsLW5tNFJHU2RZOHpwemJaSk5XOC1SVVhHNzhqYW41b2lMRzYtNE1PYUxYWlhmM0Z1NFFkcGdBdmFXcDkxdGk5OFlkN1h3bGdvWVlwTng2UGhBd2c1eHlJcEpyTWVvVllsbTlqZGczYl9QQm5UdXUzYXVydV9fUFJJUFNwV3VrQWZaMTRwUlBhSV9fNFFFaWpUTm14cF8wWUdlWlBFQmFMWW5uaE1Fc1B0dERZSC1QV3c?oc=5",
+      "source": "",
+      "category": "tv",
+      "category_label": "مشاهير",
+      "region": "arab",
+      "published": "2026-12-01T16:46:49+00:00",
+      "excerpt": "أخبار نجوم الفن العربي.",
+      "image": "assets/data/images/3c2237986f1c17-hq.jpg",
+      "image_credit": "msn.com"
     },
     {
       "id": "2ddd5cdc18",
@@ -204,7 +285,8 @@
       "region": "morocco",
       "published": "2026-12-01T16:37:57+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/16529fcca71d5c-hq.jpg"
+      "image": "assets/data/images/16529fcca71d5c-hq.jpg",
+      "image_credit": "hespress.com"
     },
     {
       "id": "b189187239",
@@ -216,19 +298,8 @@
       "region": "morocco",
       "published": "2026-12-01T16:11:47+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/85e64c42f70c59-hq.jpg"
-    },
-    {
-      "id": "01c72f91dd",
-      "title": "سامية جمال، أسرار من حياة فراشة السينما التي رفضت لقب راقصة على قبرها",
-      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOUUFqajE1MmpVakRZSTNtQVRJN3pzT3ZEWXEwNlN6a3BfMkxQTklOdVRrWjVPR0JURGx1ZWFWdWp2RmlPNUhXMXVIWFl5bVVSZ01qUzZUb0lmTmVwaUI1QmRPZTJNa3N5d3JVNlJaejhPdGcwMTFPR3RVb1h4djZWaFAxYThOeUp3Q0ExcWY2UktBQ3Z0UEtvLVVMcTdJV2dpWEVwdUV2amFLNEFyVXp5Nnd1dVdINDRVcm00SEQzWkxCMjU0UDlsclV5alZaY2Q1QUdPMEVmdnZZNFhrSXE5MXd2bXpKcWRsRXkyVktiSVMwN09HS2lFQm9BN2RISEVCalZuUXNsQ2x3V3F1TnQyRXA1UmNrVnVvb2hsQXZVMmkybjEwNk9WWWxyUVVlbm9yMnRuRmR5Z2pKaFV4Y0tHNlJqaEJFN0ZYOUZ3WmRvU3MwMzI0akFiX2VQTFAzeHBhUGhuOEYtZll0UzRhYWZrN1hWd1hNbEZuYzVnQ2hMWjNDeGNpcFNfZlpYVzYwTnczYzZ5UTNUdEFXREwtVTdNZk85Rmd6V2lKb3lr?oc=5",
-      "source": "",
-      "category": "film",
-      "category_label": "مشاهير",
-      "region": "arab",
-      "published": "2026-12-01T15:59:06+00:00",
-      "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/e480025f49fbc2-hq.jpg"
+      "image": "assets/data/images/85e64c42f70c59-hq.jpg",
+      "image_credit": "e3lam.com"
     },
     {
       "id": "714a0c5862",
@@ -240,19 +311,8 @@
       "region": "morocco",
       "published": "2026-12-01T15:46:23+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/086c18d509669c-hq.jpg"
-    },
-    {
-      "id": "68574fc3a4",
-      "title": "الدورة ال22 للمهرجان الدولي للسينما والهجرة بأكادير، بلاغ من الجمعية المنظمة",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Rd3hESnpBbnQzb0RIY21CY2poUU82OFNEOENEdU1XRTFPZXI4Z2VFdDZySVdkVTVhd2t3blIzUzFITkVwSHVEc2FGc3JHdw?oc=5",
-      "source": "",
-      "category": "film",
-      "category_label": "أفلام",
-      "region": "morocco",
-      "published": "2026-12-01T15:44:08+00:00",
-      "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/786a7cc7121b7e-hq.jpg"
+      "image": "assets/data/images/086c18d509669c-hq.jpg",
+      "image_credit": "alaraby.co.uk"
     },
     {
       "id": "41827f11b5",
@@ -264,20 +324,9 @@
       "region": "arab",
       "published": "2026-12-01T15:39:52+00:00",
       "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/4095d0f236a52e-hq.jpg",
-      "body": "قدّم عدد من نجوم الفن واجب العزاء للمصمم العالمي إيلي صعب إثر وفاة والدته.\n\nومن بين الأسماء التي عبّرت عن مواساتها وائل كفوري وهيفا وهبي ونادين لبكي.\n\nوتعكس هذه المواساة مكانة المصمم في الوسط الفني وروابطه مع أهل الفن."
-    },
-    {
-      "id": "ddf7758019",
-      "title": "أوس أوس يكشف ما فعله مخرج \"كريبتو\" حتى أذهل فريق العمل!",
-      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNbndzbFFIWnhNcU04US1iRGZncUUxYV9kQ002Z0FrbDhpZUhlYzQzRHVhQXZtTUxCb0ZDSFdzMFdBNWZwVFltSTVJZklUZGt4c0NoQ2FiWDdyaDdyWHhvN1JtU1RSLTk0VjFVa3FiUzQ1R1ZOTHRuSGFjeHlHQTNhR0hMejRJcGludF90VmNvM0tHWGx0TGpuM3M1R0c1aTNLTEF1NnBYcF9JNEdKR1NjdGxKdDAtczhzbjJlQkZZVnhpS045Uk5lbVp5V24yS3lMdkJ4SF9aR2FlaFZ1bkVvNzZfMDZONHN3M0otbEpSek11R2hjQ0VYMmZPR18wQ0JpUF9tWHBVZXRhaVRaaTJpRjJnVFJwVmpiOWJfUVFDX0NKTXgyTmh6R0FNXzlZbWNUaVB3ZWV4Y0RYakVhSjNBckdQSW96TDJMM1JUbEVNYlQzdFpHanJfc1BfZkdsZEtmQ183SzZrZnJLemNHc0lUZDNsNkwyWU11SzhnT1BLX2RvN1VCeWllbGo0SWg2QUt1cmRudzd6dWlvT1lyOUVoOW5ISlg?oc=5",
-      "source": "",
-      "category": "mix",
-      "category_label": "مشاهير",
-      "region": "arab",
-      "published": "2026-12-01T15:37:45+00:00",
-      "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/128e2470d377d0-hq.jpg"
+      "image": "assets/data/images/cm-292a1e098c6a.jpg",
+      "body": "قدّم عدد من نجوم الفن واجب العزاء للمصمم العالمي إيلي صعب إثر وفاة والدته.\n\nومن بين الأسماء التي عبّرت عن مواساتها وائل كفوري وهيفا وهبي ونادين لبكي.\n\nوتعكس هذه المواساة مكانة المصمم في الوسط الفني وروابطه مع أهل الفن.",
+      "image_credit": "Wikimedia Commons / Damien D. from Toronto, Canada (CC BY-SA 2.0)"
     },
     {
       "id": "c2adc3907d",
@@ -289,8 +338,9 @@
       "region": "morocco",
       "published": "2026-12-01T15:34:00+00:00",
       "excerpt": "أكادير تحتضن الدورة 22 للمهرجان الدولي للسينما والهجرة من 7 إلى 12 دجنبر 2026.",
-      "image": "assets/data/images/53cce00930a78f-hq.jpg",
-      "body": "تستعد مدينة أكادير لاحتضان فعاليات الدورة الثانية والعشرين من المهرجان الدولي للسينما والهجرة.\n\nوتنطلق الدورة يوم 7 دجنبر وتستمر إلى غاية 12 من الشهر نفسه سنة 2026.\n\nويجمع المهرجان بين السينما وقضايا الهجرة، ويشكل موعدا للمهتمين بالفن السابع في المدينة."
+      "image": "assets/data/images/cm-f926c828cc96.jpg",
+      "body": "تستعد مدينة أكادير لاحتضان فعاليات الدورة الثانية والعشرين من المهرجان الدولي للسينما والهجرة.\n\nوتنطلق الدورة يوم 7 دجنبر وتستمر إلى غاية 12 من الشهر نفسه سنة 2026.\n\nويجمع المهرجان بين السينما وقضايا الهجرة، ويشكل موعدا للمهتمين بالفن السابع في المدينة.",
+      "image_credit": "Wikimedia Commons / Bryan Berlin (CC BY-SA 4.0)"
     },
     {
       "id": "7f176d141d",
@@ -303,7 +353,8 @@
       "published": "2026-12-01T15:30:29+00:00",
       "excerpt": "مدينة الداخلة تحتضن مهرجان أفلام السياحة.",
       "image": "https://i1.hespress.com/wp-content/uploads/2026/12/Dakhla.jpg",
-      "body": "تحتضن مدينة الداخلة مهرجان أفلام السياحة.\n\nويأتي هذا الحدث ليجعل من المدينة محطة للسينما المرتبطة بالسياحة والسفر.\n\nوتتواصل التفاصيل الخاصة ببرنامج التظاهرة وفقراتها."
+      "body": "تحتضن مدينة الداخلة مهرجان أفلام السياحة.\n\nويأتي هذا الحدث ليجعل من المدينة محطة للسينما المرتبطة بالسياحة والسفر.\n\nوتتواصل التفاصيل الخاصة ببرنامج التظاهرة وفقراتها.",
+      "image_credit": "i1.hespress.com"
     },
     {
       "id": "c225a67582",
@@ -315,8 +366,9 @@
       "region": "morocco",
       "published": "2026-12-01T15:15:24+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/cad2574907fab4-hq.jpg",
-      "body": "احتضنت مدينة الدار البيضاء العرض ما قبل الأول لفيلم \"جحيم العابرين\".\n\nالفيلم مقتبس عن إحدى الروايات الأكثر مبيعا للكاتب أسامة المسلم.\n\nويُعد العرض خطوة نحو الإطلاق الرسمي للعمل أمام الجمهور."
+      "image": "assets/data/images/cm-fe3a4fe23e9c.jpg",
+      "body": "احتضنت مدينة الدار البيضاء العرض ما قبل الأول لفيلم \"جحيم العابرين\".\n\nالفيلم مقتبس عن إحدى الروايات الأكثر مبيعا للكاتب أسامة المسلم.\n\nويُعد العرض خطوة نحو الإطلاق الرسمي للعمل أمام الجمهور.",
+      "image_credit": "Wikimedia Commons / Frank Schulenburg (CC BY-SA 4.0)"
     },
     {
       "id": "a93900cbbb",
@@ -328,7 +380,8 @@
       "region": "morocco",
       "published": "2026-12-01T15:13:41+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/e62b69bf9f69de-hq.jpg"
+      "image": "assets/data/images/e62b69bf9f69de-hq.jpg",
+      "image_credit": "youtube.com"
     },
     {
       "id": "f4ffa21715",
@@ -340,8 +393,9 @@
       "region": "arab",
       "published": "2026-12-01T15:11:17+00:00",
       "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/2af1775766d6fa-hq.jpg",
-      "body": "كشف الفنان محمد جمعة كواليس رحلته الفنية، خلال مشاركته في مهرجان المسرح العربي.\n\nوتحدث عن التحديات التي تواجه الفنان في طريق الاحتراف.\n\nوتأتي هذه الشهادة ضمن فعاليات المهرجان الذي يحتفي بالمسرح العربي وتجارب أهله."
+      "image": "assets/data/images/cm-9a4f5c2e2872.jpg",
+      "body": "كشف الفنان محمد جمعة كواليس رحلته الفنية، خلال مشاركته في مهرجان المسرح العربي.\n\nوتحدث عن التحديات التي تواجه الفنان في طريق الاحتراف.\n\nوتأتي هذه الشهادة ضمن فعاليات المهرجان الذي يحتفي بالمسرح العربي وتجارب أهله.",
+      "image_credit": "Wikimedia Commons / Gargarapalvin (CC BY-SA 4.0)"
     },
     {
       "id": "9edc7c256c",
@@ -353,8 +407,9 @@
       "region": "arab",
       "published": "2026-12-01T15:08:00+00:00",
       "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/1a6cedbdf43055-hq.jpg",
-      "body": "أقيمت ليلة الموضة البريطانية وسط حضور لافت لعدد من النجمات.\n\nوأُعلن خلال الحفل عن الفائزين بجوائز الموضة.\n\nوخطفت إطلالات النجمات الأنظار، لتكون من أبرز ما ميّز الأمسية."
+      "image": "assets/data/images/cm-dee843cb6176.jpg",
+      "body": "أقيمت ليلة الموضة البريطانية وسط حضور لافت لعدد من النجمات.\n\nوأُعلن خلال الحفل عن الفائزين بجوائز الموضة.\n\nوخطفت إطلالات النجمات الأنظار، لتكون من أبرز ما ميّز الأمسية.",
+      "image_credit": "Wikimedia Commons / Gobierno de Chile (CC BY 2.0)"
     },
     {
       "id": "1854431120",
@@ -366,8 +421,9 @@
       "region": "morocco",
       "published": "2026-12-01T14:57:38+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/9b48a55588589c-hq.jpg",
-      "body": "أهدى مهرجان مكناس دورته الخامسة لروح الفنان المسرحي والسينمائي نبيل لحلو.\n\nويأتي هذا الإهداء تكريما لمسار الراحل وما قدمه للمسرح والسينما.\n\nوتحمل الدورة بذلك بعدا وفائيا إلى جانب برنامجها الفني."
+      "image": "assets/data/images/cm-0563f5f1d4a3.jpg",
+      "body": "أهدى مهرجان مكناس دورته الخامسة لروح الفنان المسرحي والسينمائي نبيل لحلو.\n\nويأتي هذا الإهداء تكريما لمسار الراحل وما قدمه للمسرح والسينما.\n\nوتحمل الدورة بذلك بعدا وفائيا إلى جانب برنامجها الفني.",
+      "image_credit": "Wikimedia Commons / Wikiuka (CC BY 4.0)"
     },
     {
       "id": "a2218e9c9b",
@@ -379,8 +435,9 @@
       "region": "morocco",
       "published": "2026-12-01T14:52:38+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/b77cd8b49f7da9-hq.jpg",
-      "body": "انتهى تصوير فيلم \"هاملت من عزبة الصفيح\".\n\nوكان الفيلم قد فاز بجائزة في مهرجان مراكش.\n\nوبانتهاء التصوير يدخل العمل مرحلة جديدة في مساره نحو الجمهور."
+      "image": "assets/data/images/cm-8cf4a2c3181e.jpg",
+      "body": "انتهى تصوير فيلم \"هاملت من عزبة الصفيح\".\n\nوكان الفيلم قد فاز بجائزة في مهرجان مراكش.\n\nوبانتهاء التصوير يدخل العمل مرحلة جديدة في مساره نحو الجمهور.",
+      "image_credit": "Wikimedia Commons / Segolene Liger (CC BY-SA 4.0)"
     },
     {
       "id": "a83934ac1a",
@@ -392,8 +449,9 @@
       "region": "arab",
       "published": "2026-12-01T14:43:30+00:00",
       "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/3ef40ed0e12df9-hq.jpg",
-      "body": "يشوّق الفنان رامي عياش جمهوره لأغنية جديدة بعنوان \"إحنا عسل وطحينة\".\n\nوطرح تساؤلا حول هوية من يشاركه العمل، ما زاد من فضول المتابعين.\n\nويترقب الجمهور الكشف عن تفاصيل الأغنية في الأيام المقبلة."
+      "image": "assets/data/images/cm-e67420dfed54.jpg",
+      "body": "يشوّق الفنان رامي عياش جمهوره لأغنية جديدة بعنوان \"إحنا عسل وطحينة\".\n\nوطرح تساؤلا حول هوية من يشاركه العمل، ما زاد من فضول المتابعين.\n\nويترقب الجمهور الكشف عن تفاصيل الأغنية في الأيام المقبلة.",
+      "image_credit": "Wikimedia Commons / Chicken4War (CC BY-SA 4.0)"
     },
     {
       "id": "0fa4714e64",
@@ -406,7 +464,8 @@
       "published": "2026-12-01T14:30:25+00:00",
       "excerpt": "انطلاق الدورة 38 من المهرجان الدولي لأفلام السياحة بالداخلة، في أول تنظيم له بالمغرب وإفريقيا.",
       "image": "https://i1.hespress.com/wp-content/uploads/2026/12/dakhla-tourisme-2.jpg",
-      "body": "احتضنت مدينة الداخلة، اليوم، انطلاق فعاليات الدورة الثامنة والثلاثين من المهرجان الدولي لأفلام السياحة.\n\nويُعد هذا أول تنظيم لهذا الحدث بالمغرب وإفريقيا.\n\nوتشكل الانطلاقة سابقة إفريقية في مجال السينما المرتبطة بالسياحة."
+      "body": "احتضنت مدينة الداخلة، اليوم، انطلاق فعاليات الدورة الثامنة والثلاثين من المهرجان الدولي لأفلام السياحة.\n\nويُعد هذا أول تنظيم لهذا الحدث بالمغرب وإفريقيا.\n\nوتشكل الانطلاقة سابقة إفريقية في مجال السينما المرتبطة بالسياحة.",
+      "image_credit": "i1.hespress.com"
     },
     {
       "id": "c2378df035",
@@ -418,8 +477,22 @@
       "region": "morocco",
       "published": "2026-12-01T14:05:31+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/0ef402786718d6-hq.jpg",
-      "body": "ينظم مهرجان مكناس للمسرح دورته الخامسة بانفتاح على تجارب مسرحية من المغرب وخارجه.\n\nوتحتفي الدورة بروح الفنان نبيل لحلو.\n\nويجمع البرنامج بين التنوع الفني والوفاء لأحد أسماء المسرح المغربي."
+      "image": "assets/data/images/cm-3aaf9d308a08.jpg",
+      "body": "ينظم مهرجان مكناس للمسرح دورته الخامسة بانفتاح على تجارب مسرحية من المغرب وخارجه.\n\nوتحتفي الدورة بروح الفنان نبيل لحلو.\n\nويجمع البرنامج بين التنوع الفني والوفاء لأحد أسماء المسرح المغربي.",
+      "image_credit": "Wikimedia Commons / Dosseman (CC BY-SA 4.0)"
+    },
+    {
+      "id": "68574fc3a4",
+      "title": "الدورة ال22 للمهرجان الدولي للسينما والهجرة بأكادير، بلاغ من الجمعية المنظمة",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91QWhBTzZXY3d1ZS02cFAxRHlsZ0V0VV91UUZrSXY4czBJTV91LXVhNVVDYzBwdGI2bzNIMnlGaUNjZ0hwUmRjTA?oc=5",
+      "source": "",
+      "category": "film",
+      "category_label": "أفلام",
+      "region": "morocco",
+      "published": "2026-12-01T14:03:38+00:00",
+      "excerpt": "أخبار الفن والثقافة بالمغرب.",
+      "image": "assets/data/images/786a7cc7121b7e-hq.jpg",
+      "image_credit": "dpress.ma"
     },
     {
       "id": "2b74b0d654",
@@ -431,32 +504,9 @@
       "region": "arab",
       "published": "2026-12-01T14:00:00+00:00",
       "excerpt": "أخبار نجوم الفن العربي.",
-      "image": "assets/data/images/c0c93237ce6939-hq.jpg",
-      "body": "قال جاسم الرميحي إن حالة الحراك السينمائي في قطر تمنح فرصا لكثير من المواهب.\n\nويعكس هذا الرأي اهتماما متزايدا بالسينما في البلاد.\n\nويرى أن هذا الحراك يفتح المجال أمام الأجيال الجديدة من الموهوبين."
-    },
-    {
-      "id": "416d15d31c",
-      "title": "طنجة تحتضن الدورة 26 للمهرجان الوطني للفيلم من 26 مارس إلى 3 أبريل 2027",
-      "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxPU1NfRTdZbk9TaU5MeTFQeXFab2pHRTlKakxzVE5JbWhBSU96clVBUXM4eDJkOFVBa1piRjBUUmJSMll0ZC0wMy1HMUZtV2MxMEEwLVc0N2w2MGxmQXlXVUZaMXJ0OXFZMVhpY1V3a2Z3RTdXMzA3UUdOanN4NVpVS21jNWdzTG95SWpjeThWWHlJeWFQUEh4Qm1iRHdKeE1Wd3haeDZUNUhSWFBDYmZWZjdObkZUOVROM0R0OHJfbG8yeG9pem9mRFV2ckRCTUNERHFJTTFCUTJmdFV2a0gtbGRXSTd4T1Y3M3RtSUtTcHpOaVZHOGNCVXBtWWF4TTJ5VF9JUjhWM3h0czJwd25PRWlfUWgxQXBjSGxSMGVsVUR4cm9QclhTVEJ3NS1GTGxXdmJOTHBXTnJzUnlqbmR5NWJrYTByM3Btb08tcmxQakpQNThSd3ZLbUNVNi1RRW1SZVFITl9oVkVkajl2N2tPTThTQ0tzSXE3Zk1vSUxQd0k4UHJwNW1WbElYZW4tWUtGalNZRGNiR2JsMXU1LW5aa2k1Q1RvTS1fbkNZcjZyTDlfZkJ3YkQ2ZnJPNUxEZno1a3hsNzR6SFV5am4tbmNXYWxRUmhnNzdTRTgydEtUVXpVRWxjYmFDSkNtaWFrVWw0c1JfTWxCTUM?oc=5",
-      "source": "",
-      "category": "film",
-      "category_label": "أفلام",
-      "region": "morocco",
-      "published": "2026-12-01T13:33:00+00:00",
-      "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/img/placeholder.svg"
-    },
-    {
-      "id": "47b171cc37",
-      "title": "مسرح رياض السلطان بطنجة يكشف عن برنامج دجنبر 2026 ويختتم العام بعروض مسرحية وموسيقية متنوعة",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBaOXYyZkExMFY3YmI0c3ZQT3YyV0U2cFdUNFQ4TFM1c25wT1hRZGtuZmc5bkpqSTM0X3VSbkVFNldmQQ?oc=5",
-      "source": "",
-      "category": "theater",
-      "category_label": "مسرح",
-      "region": "morocco",
-      "published": "2026-12-01T13:30:59+00:00",
-      "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/img/placeholder.svg"
+      "image": "assets/data/images/cm-1a0938bd1e98.jpg",
+      "body": "قال جاسم الرميحي إن حالة الحراك السينمائي في قطر تمنح فرصا لكثير من المواهب.\n\nويعكس هذا الرأي اهتماما متزايدا بالسينما في البلاد.\n\nويرى أن هذا الحراك يفتح المجال أمام الأجيال الجديدة من الموهوبين.",
+      "image_credit": "Wikimedia Commons / Jennifer 8. Lee (CC BY-SA 4.0)"
     },
     {
       "id": "9e967c169d",
@@ -468,8 +518,9 @@
       "region": "morocco",
       "published": "2026-12-01T13:12:59+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/c3f4f5ac1f7cf3-hq.jpg",
-      "body": "يحتضن مسرح محمد الخامس حفل تخرج الفوج السادس والثلاثين للمعهد العالي للفن المسرحي والتنشيط الثقافي.\n\nويُعد الحفل محطة للاحتفاء بخريجي المعهد.\n\nويأتي في سياق الاهتمام بتكوين أجيال جديدة من الفنانين."
+      "image": "assets/data/images/cm-6632b352e925.jpg",
+      "body": "يحتضن مسرح محمد الخامس حفل تخرج الفوج السادس والثلاثين للمعهد العالي للفن المسرحي والتنشيط الثقافي.\n\nويُعد الحفل محطة للاحتفاء بخريجي المعهد.\n\nويأتي في سياق الاهتمام بتكوين أجيال جديدة من الفنانين.",
+      "image_credit": "Wikimedia Commons / Dosseman (CC BY-SA 4.0)"
     },
     {
       "id": "c3176f2beb",
@@ -481,8 +532,9 @@
       "region": "arab",
       "published": "2026-12-01T12:58:00+00:00",
       "excerpt": "التخت العربي يحتفي بكنوز الغناء العربي على مسرح الجمهورية.",
-      "image": "assets/data/images/c3176f2beb3a01-hq.jpg",
-      "body": "يحتفي التخت العربي بكنوز الغناء العربي على مسرح الجمهورية.\n\nويقدم العرض مختارات من التراث الغنائي العربي.\n\nويشكل الحفل فرصة للاستمتاع بالأصالة الموسيقية."
+      "image": "assets/data/images/cm-ea96c9017005.jpg",
+      "body": "يحتفي التخت العربي بكنوز الغناء العربي على مسرح الجمهورية.\n\nويقدم العرض مختارات من التراث الغنائي العربي.\n\nويشكل الحفل فرصة للاستمتاع بالأصالة الموسيقية.",
+      "image_credit": "Wikimedia Commons / MichalPL (CC BY-SA 4.0)"
     },
     {
       "id": "81bef79c2e",
@@ -494,8 +546,9 @@
       "region": "morocco",
       "published": "2026-12-01T12:49:51+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/5c8c3728e98c73-hq.jpg",
-      "body": "فاز نصر سامي بالجائزة الثانية في مسابقة تأليف النص المسرحي.\n\nوجاء فوزه عن نص يمتد من \"الناظرون إلى النجوم\" إلى \"برج طيبة\".\n\nويُعد هذا التتويج إضافة إلى مسيرته في الكتابة المسرحية."
+      "image": "assets/data/images/cm-632b721c5bba.jpg",
+      "body": "فاز نصر سامي بالجائزة الثانية في مسابقة تأليف النص المسرحي.\n\nوجاء فوزه عن نص يمتد من \"الناظرون إلى النجوم\" إلى \"برج طيبة\".\n\nويُعد هذا التتويج إضافة إلى مسيرته في الكتابة المسرحية.",
+      "image_credit": "Wikimedia Commons / Dosseman (CC BY-SA 4.0)"
     },
     {
       "id": "be8fea073f",
@@ -507,8 +560,9 @@
       "region": "morocco",
       "published": "2026-12-01T11:50:24+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/a434a71e209a48-hq.jpg",
-      "body": "يتناول هذا المقال موضوع الاختيار والصدى في المهرجان الدولي للفيلم بمراكش.\n\nويقدم قراءة في ما يميز اختيارات المهرجان وما تخلفه من أثر.\n\nوتندرج هذه القراءة ضمن النقاش الثقافي حول السينما بالمغرب."
+      "image": "assets/data/images/cm-fa98ee415958.jpg",
+      "body": "يتناول هذا المقال موضوع الاختيار والصدى في المهرجان الدولي للفيلم بمراكش.\n\nويقدم قراءة في ما يميز اختيارات المهرجان وما تخلفه من أثر.\n\nوتندرج هذه القراءة ضمن النقاش الثقافي حول السينما بالمغرب.",
+      "image_credit": "Wikimedia Commons / Jennifer 8. Lee (CC BY-SA 4.0)"
     },
     {
       "id": "f6dce72114",
@@ -520,8 +574,9 @@
       "region": "arab",
       "published": "2026-12-01T11:47:09+00:00",
       "excerpt": "مهرجان مالمو يحتضن مختبرا للمواهب السينمائية النوردية العربية.",
-      "image": "assets/data/images/f6dce72114b94b-hq.jpg",
-      "body": "يحتضن مهرجان مالمو مختبرا للمواهب السينمائية النوردية العربية.\n\nويهدف المختبر إلى جمع مواهب من الفضاءين النوردي والعربي.\n\nويشكل فرصة لتبادل التجارب في مجال السينما."
+      "image": "assets/data/images/cm-fe3a4fe23e9c.jpg",
+      "body": "يحتضن مهرجان مالمو مختبرا للمواهب السينمائية النوردية العربية.\n\nويهدف المختبر إلى جمع مواهب من الفضاءين النوردي والعربي.\n\nويشكل فرصة لتبادل التجارب في مجال السينما.",
+      "image_credit": "Wikimedia Commons / Frank Schulenburg (CC BY-SA 4.0)"
     },
     {
       "id": "a65a0f0c9b",
@@ -533,8 +588,9 @@
       "region": "morocco",
       "published": "2026-12-01T11:41:30+00:00",
       "excerpt": "أسامة المسلم يعود إلى المغرب بفيلم \"جحيم العابرين\" بعد ذكريات معرض الكتاب.",
-      "image": "assets/data/images/f372d3fa5aac31-hq.jpg",
-      "body": "يعود الكاتب أسامة المسلم إلى المغرب بفيلم \"جحيم العابرين\".\n\nويستحضر في عودته ذكريات إغماءات معرض الكتاب، قبل أن ينتقل إلى سحر السينما.\n\nوهكذا تلتقي الرواية بالفن السابع في هذا العمل."
+      "image": "assets/data/images/cm-0563f5f1d4a3.jpg",
+      "body": "يعود الكاتب أسامة المسلم إلى المغرب بفيلم \"جحيم العابرين\".\n\nويستحضر في عودته ذكريات إغماءات معرض الكتاب، قبل أن ينتقل إلى سحر السينما.\n\nوهكذا تلتقي الرواية بالفن السابع في هذا العمل.",
+      "image_credit": "Wikimedia Commons / Wikiuka (CC BY 4.0)"
     },
     {
       "id": "9221a732b5",
@@ -546,8 +602,9 @@
       "region": "arab",
       "published": "2026-12-01T11:23:04+00:00",
       "excerpt": "إلهام شاهين تحتفل بعيد الاتحاد الإماراتي بصحبة نجوم الفن.",
-      "image": "assets/data/images/020a56f775885b-hq.jpg",
-      "body": "احتفلت الفنانة إلهام شاهين بعيد الاتحاد الإماراتي بصحبة عدد من نجوم الفن.\n\nوتداول متابعون صور المناسبة.\n\nوعكست الأجواء روح الاحتفال بين أهل الفن."
+      "image": "assets/data/images/cm-643a6b18f356.jpg",
+      "body": "احتفلت الفنانة إلهام شاهين بعيد الاتحاد الإماراتي بصحبة عدد من نجوم الفن.\n\nوتداول متابعون صور المناسبة.\n\nوعكست الأجواء روح الاحتفال بين أهل الفن.",
+      "image_credit": "Wikimedia Commons / Alan Light (CC BY 2.0)"
     },
     {
       "id": "d45275bb87",
@@ -559,8 +616,9 @@
       "region": "morocco",
       "published": "2026-12-01T11:11:42+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/7b620dbda1d43a-hq.jpg",
-      "body": "يقترب موعد المهرجان الدولي لفنون السيرك.\n\nويطمح محمد عبيدي إلى جعل مدينة خريبكة ملتقى دوليا لهذا الفن.\n\nويراهن على تعزيز حضور فنون السيرك في المشهد الثقافي."
+      "image": "assets/data/images/cm-d29b91c63109.jpg",
+      "body": "يقترب موعد المهرجان الدولي لفنون السيرك.\n\nويطمح محمد عبيدي إلى جعل مدينة خريبكة ملتقى دوليا لهذا الفن.\n\nويراهن على تعزيز حضور فنون السيرك في المشهد الثقافي.",
+      "image_credit": "Wikimedia Commons / Max Van Aalst (CC BY 4.0)"
     },
     {
       "id": "aea790d1d8",
@@ -572,8 +630,9 @@
       "region": "morocco",
       "published": "2026-11-30T12:50:00+00:00",
       "excerpt": "اختُتمت الدورة 23 من المهرجان الدولي للفيلم بمراكش بتتويج الفيلم الكاميروني «بيت الريح» بالجائزة الكبرى بعد تسعة أيام من العروض.",
-      "image": "assets/data/images/aea790d1d8.jpg",
-      "body": "أُسدل الستار مساء السبت 28 نونبر على الدورة الثالثة والعشرين من المهرجان الدولي للفيلم بمراكش، بتتويج الفيلم الكاميروني «بيت الريح» للمخرج أوغست برنار كويمو يانغو بجائزة النجمة الذهبية.\n\nترأست لجنة التحكيم الممثلة الفرنسية ماريون كوتيار، وفصلت بين 13 فيلما في المسابقة الرسمية. ونال فيلم «فتيات حزينات» جائزة لجنة التحكيم، وعادت جائزة الإخراج إلى رفيقي فاريالا عن «فتى الكونغو».\n\nوتقاسمت الممثلتان ماريا ناكوزي وريم مروة جائزة أفضل أداء نسائي عن الفيلم اللبناني البرازيلي «غضب»، بينما فاز بيونار مونتو بجائزة أفضل أداء رجالي عن فيلم «ماري مادلين».\n\nوسجلت الدورة رقما قياسيا في الحضور، إذ تابع قرابة 50 ألف متفرج 74 فيلما من 38 بلدا. وكرم المهرجان الأمريكيين جيف غولدبلوم وجون تورتورو، إلى جانب الفنان المغربي يونس ميغري."
+      "image": "assets/data/images/cm-a78df415a224.jpg",
+      "body": "أُسدل الستار مساء السبت 28 نونبر على الدورة الثالثة والعشرين من المهرجان الدولي للفيلم بمراكش، بتتويج الفيلم الكاميروني «بيت الريح» للمخرج أوغست برنار كويمو يانغو بجائزة النجمة الذهبية.\n\nترأست لجنة التحكيم الممثلة الفرنسية ماريون كوتيار، وفصلت بين 13 فيلما في المسابقة الرسمية. ونال فيلم «فتيات حزينات» جائزة لجنة التحكيم، وعادت جائزة الإخراج إلى رفيقي فاريالا عن «فتى الكونغو».\n\nوتقاسمت الممثلتان ماريا ناكوزي وريم مروة جائزة أفضل أداء نسائي عن الفيلم اللبناني البرازيلي «غضب»، بينما فاز بيونار مونتو بجائزة أفضل أداء رجالي عن فيلم «ماري مادلين».\n\nوسجلت الدورة رقما قياسيا في الحضور، إذ تابع قرابة 50 ألف متفرج 74 فيلما من 38 بلدا. وكرم المهرجان الأمريكيين جيف غولدبلوم وجون تورتورو، إلى جانب الفنان المغربي يونس ميغري.",
+      "image_credit": "Wikimedia Commons / Syced (CC0)"
     },
     {
       "id": "cb87701987",
@@ -585,8 +644,9 @@
       "region": "morocco",
       "published": "2026-11-30T12:45:00+00:00",
       "excerpt": "جمع برنامج «عيطة بلادي» في حلقته الأولى الفنان الشعبي بالفنانة منال بنشليخة في أداء يمزج التراث بالأسلوب العصري.",
-      "image": "assets/data/images/cb87701987.jpg",
-      "body": "اجتمع الفنان الشعبي عبد الله الداودي بالفنانة منال بنشليخة في ديو أعاد إحياء إيقاعات «عيطة ركوب الخيل»، وذلك يوم السبت.\n\nجاء العمل ضمن الحلقة الأولى من برنامج «عيطة بلادي»، الذي يجمع فنانين من أجيال وتجارب مختلفة لاستحضار التراث الغنائي المغربي.\n\nقدم الثنائي الأداء بروح تجديدية، مع الحفاظ على خصوصية العيطة وإيقاعاتها، في مزج بين اللون الشعبي المغربي والأسلوب الفني المعاصر.\n\nويسلط هذا اللقاء الضوء من جديد على فن العيطة، أحد التعبيرات الموسيقية التي تحمل ذاكرة فنية وتراثية متجذرة في الثقافة المغربية."
+      "image": "assets/data/images/cm-aafbf0150b75.jpg",
+      "body": "اجتمع الفنان الشعبي عبد الله الداودي بالفنانة منال بنشليخة في ديو أعاد إحياء إيقاعات «عيطة ركوب الخيل»، وذلك يوم السبت.\n\nجاء العمل ضمن الحلقة الأولى من برنامج «عيطة بلادي»، الذي يجمع فنانين من أجيال وتجارب مختلفة لاستحضار التراث الغنائي المغربي.\n\nقدم الثنائي الأداء بروح تجديدية، مع الحفاظ على خصوصية العيطة وإيقاعاتها، في مزج بين اللون الشعبي المغربي والأسلوب الفني المعاصر.\n\nويسلط هذا اللقاء الضوء من جديد على فن العيطة، أحد التعبيرات الموسيقية التي تحمل ذاكرة فنية وتراثية متجذرة في الثقافة المغربية.",
+      "image_credit": "Wikimedia Commons / Richard Humphrey (CC BY-SA 2.0)"
     },
     {
       "id": "d0c1e05318",
@@ -598,8 +658,9 @@
       "region": "morocco",
       "published": "2026-11-30T11:35:00+00:00",
       "excerpt": "عمل غنائي جماعي أنجزه الفنان مسلم خصيصا ليكون موسيقى الفيلم المغربي «CAGOULE».",
-      "image": "assets/data/images/d0c1e05318.jpg",
-      "body": "اختار الفنان المغربي «مسلم» تجربة جديدة بعمل غنائي جماعي أنجزه خصيصا ليكون جنريك الفيلم السينمائي المغربي «CAGOULE».\n\nيخرج العمل عن نمط الأغاني الفردية التي اعتاد مسلم تقديمها، إذ يجمع أصواتا وأساليب غنائية مختلفة في قالب موسيقي واحد يخدم رؤية الفيلم.\n\nوطُرحت الأغنية يوم الخميس 26 نونبر على يوتيوب وتطبيقات الموسيقى الرقمية.\n\nوتبرز الخطوة أهمية التعاون بين الفنانين المغاربة في أعمال ترتبط بالصناعة السينمائية."
+      "image": "assets/data/images/cm-fd7d30863c0c.jpg",
+      "body": "اختار الفنان المغربي «مسلم» تجربة جديدة بعمل غنائي جماعي أنجزه خصيصا ليكون جنريك الفيلم السينمائي المغربي «CAGOULE».\n\nيخرج العمل عن نمط الأغاني الفردية التي اعتاد مسلم تقديمها، إذ يجمع أصواتا وأساليب غنائية مختلفة في قالب موسيقي واحد يخدم رؤية الفيلم.\n\nوطُرحت الأغنية يوم الخميس 26 نونبر على يوتيوب وتطبيقات الموسيقى الرقمية.\n\nوتبرز الخطوة أهمية التعاون بين الفنانين المغاربة في أعمال ترتبط بالصناعة السينمائية.",
+      "image_credit": "Wikimedia Commons / Mickey Đại Phát (CC BY-SA 4.0)"
     },
     {
       "id": "89585f72f8",
@@ -611,8 +672,9 @@
       "region": "morocco",
       "published": "2026-11-30T11:30:00+00:00",
       "excerpt": "تعاون جديد يجمع حاتم عمور بالصوت الشاب هبة الناجي، ابنة برنامج «ستارلايت»، على المنصات الموسيقية ويوتيوب.",
-      "image": "assets/data/images/89585f72f8.jpg",
-      "body": "أطلق الفنان المغربي حاتم عمور أغنيته الجديدة «شيبتيني» بمشاركة هبة الناجي، وهي متاحة على المنصات الموسيقية وعلى قناته الرسمية في يوتيوب.\n\nوكان عمور قد شوق جمهوره للعمل في الأيام الماضية، في إطار حضوره المتواصل على الساحة الفنية بأعمال تجمع بين التجديد الموسيقي والاختيارات المتنوعة.\n\nوتضيف الأغنية محطة جديدة إلى مسار فنان رسخ مكانته خلال السنوات الأخيرة ضمن أبرز الأصوات المغربية."
+      "image": "assets/data/images/cm-87ae4d4a9586.jpg",
+      "body": "أطلق الفنان المغربي حاتم عمور أغنيته الجديدة «شيبتيني» بمشاركة هبة الناجي، وهي متاحة على المنصات الموسيقية وعلى قناته الرسمية في يوتيوب.\n\nوكان عمور قد شوق جمهوره للعمل في الأيام الماضية، في إطار حضوره المتواصل على الساحة الفنية بأعمال تجمع بين التجديد الموسيقي والاختيارات المتنوعة.\n\nوتضيف الأغنية محطة جديدة إلى مسار فنان رسخ مكانته خلال السنوات الأخيرة ضمن أبرز الأصوات المغربية.",
+      "image_credit": "Wikimedia Commons / Mickey Đại Phát (CC BY-SA 4.0)"
     },
     {
       "id": "b2e0c55cb4",
@@ -624,8 +686,9 @@
       "region": "morocco",
       "published": "2026-11-30T11:25:00+00:00",
       "excerpt": "يعود الممثل في الموسم الرمضاني المقبل عبر مسلسل «علاش لا» على القناة الثانية بدور اجتماعي تشويقي مختلف.",
-      "image": "assets/data/images/b2e0c55cb4.jpg",
-      "body": "يستعد الممثل المغربي أنس البسبوسي للعودة إلى الشاشة في الموسم الرمضاني المقبل عبر مسلسل «علاش لا»، المنتظر عرضه على القناة الثانية.\n\nويجسد في العمل شخصية «آدم» ضمن قصة اجتماعية تشويقية تتداخل فيها الأبعاد النفسية والاجتماعية، وهو دور يبدو بعيدا عما اعتاد تقديمه.\n\nوكشف البسبوسي عن إطلالته الجديدة استعدادا للدور عبر حسابه على إنستغرام، فتفاعل متابعوه بفضول مع التحول.\n\nالمسلسل من إخراج وسيناريو مراد الخودي وإنتاج «Image Factory»، ولم يُكشف بعد عن مزيد من التفاصيل حول القصة وأبطال العمل."
+      "image": "assets/data/images/cm-c412b04bf0e1.jpg",
+      "body": "يستعد الممثل المغربي أنس البسبوسي للعودة إلى الشاشة في الموسم الرمضاني المقبل عبر مسلسل «علاش لا»، المنتظر عرضه على القناة الثانية.\n\nويجسد في العمل شخصية «آدم» ضمن قصة اجتماعية تشويقية تتداخل فيها الأبعاد النفسية والاجتماعية، وهو دور يبدو بعيدا عما اعتاد تقديمه.\n\nوكشف البسبوسي عن إطلالته الجديدة استعدادا للدور عبر حسابه على إنستغرام، فتفاعل متابعوه بفضول مع التحول.\n\nالمسلسل من إخراج وسيناريو مراد الخودي وإنتاج «Image Factory»، ولم يُكشف بعد عن مزيد من التفاصيل حول القصة وأبطال العمل.",
+      "image_credit": "Wikimedia Commons / Reino Loppinen / Ilta-Sanomat (Public domain)"
     },
     {
       "id": "9327bfc549",
@@ -637,8 +700,9 @@
       "region": "arab",
       "published": "2026-11-30T10:15:00+00:00",
       "excerpt": "احتضن وسط القاهرة حفل «رجال العام»، وحضره عدد كبير من نجوم الفن والموسيقى بإطلالات لافتة.",
-      "image": "assets/data/images/9327bfc549.jpg",
-      "body": "احتضن وسط القاهرة حفل «جي كيو الشرق الأوسط» لرجال العام 2026، في استوديو سمارة داخل سينما راديو.\n\nحضر السجادة الحمراء عدد من نجوم الفن، منهم منى زكي ويسرا وهند صبري وغادة عبد الرازق ودرة وعمرو سعد وأحمد مالك وأمينة خليل وهشام جمال.\n\nتنوعت الإطلالات بين الأناقة الكلاسيكية والتصاميم الجريئة، فاختارت فيفي عبده فستانا أحمر، وظهرت منى زكي ببدلة سوداء، وتألقت درة وتارا عماد بالأسود."
+      "image": "assets/data/images/cm-0b803c7be226.jpg",
+      "body": "احتضن وسط القاهرة حفل «جي كيو الشرق الأوسط» لرجال العام 2026، في استوديو سمارة داخل سينما راديو.\n\nحضر السجادة الحمراء عدد من نجوم الفن، منهم منى زكي ويسرا وهند صبري وغادة عبد الرازق ودرة وعمرو سعد وأحمد مالك وأمينة خليل وهشام جمال.\n\nتنوعت الإطلالات بين الأناقة الكلاسيكية والتصاميم الجريئة، فاختارت فيفي عبده فستانا أحمر، وظهرت منى زكي ببدلة سوداء، وتألقت درة وتارا عماد بالأسود.",
+      "image_credit": "Wikimedia Commons / Wil540 art (CC BY 4.0)"
     },
     {
       "id": "05c4fe4042",
@@ -650,8 +714,9 @@
       "region": "arab",
       "published": "2026-11-30T10:10:00+00:00",
       "excerpt": "أعلنت وارنر بروس انضمام نجم «Outlander» إلى فريق الفيلم الجديد من عالم سيد الخواتم بإخراج آندي سيركس.",
-      "image": "assets/data/images/05c4fe4042.jpg",
-      "body": "انضم الممثل الاسكتلندي سام هيوغان، نجم مسلسل «Outlander»، إلى فريق فيلم «The Lord of the Rings: The Hunt for Gollum».\n\nوأعلنت شركة وارنر بروس الخبر عبر وسائل التواصل الاجتماعي يوم الاثنين.\n\nسيؤدي هيوغان شخصية «بيريك»، أحد آخر رجال الغابة في أرض ميركوود، وهم شعب من الشماليين استقر هناك وواجه تهديدات الأورك والذئاب وقطاع الطرق.\n\nوكان تصوير الفيلم قد انتهى، لكن المخرج آندي سيركس وفريقه ما زالوا يعلنون أسماء الممثلين."
+      "image": "assets/data/images/cm-0563f5f1d4a3.jpg",
+      "body": "انضم الممثل الاسكتلندي سام هيوغان، نجم مسلسل «Outlander»، إلى فريق فيلم «The Lord of the Rings: The Hunt for Gollum».\n\nوأعلنت شركة وارنر بروس الخبر عبر وسائل التواصل الاجتماعي يوم الاثنين.\n\nسيؤدي هيوغان شخصية «بيريك»، أحد آخر رجال الغابة في أرض ميركوود، وهم شعب من الشماليين استقر هناك وواجه تهديدات الأورك والذئاب وقطاع الطرق.\n\nوكان تصوير الفيلم قد انتهى، لكن المخرج آندي سيركس وفريقه ما زالوا يعلنون أسماء الممثلين.",
+      "image_credit": "Wikimedia Commons / Wikiuka (CC BY 4.0)"
     },
     {
       "id": "8b4b5bfb67",
@@ -663,8 +728,9 @@
       "region": "arab",
       "published": "2026-11-30T09:45:00+00:00",
       "excerpt": "الفنان المصري يواصل التحضير لعمله الجديد.",
-      "image": "assets/data/images/8b4b5bfb67.jpg",
-      "body": "يشارك الفنان المصري أحمد السقا في الموسم الرمضاني المقبل بمسلسل «كتف في كتف»، الذي يدور في إطار اجتماعي تشويقي.\n\nالمسلسل من تأليف مهاب طارق وإخراج شادي عبد السلام، ويشارك في بطولته أحمد غزي وسيد رجب وجنا الأشقر وندى موسى ومحمد عبده.\n\nومن المقرر أن يبدأ السقا تصوير أولى مشاهده، بينما تواصل الشركة المنتجة التعاقد مع باقي أبطال العمل قبل الإعلان الرسمي عن بدء التصوير."
+      "image": "assets/data/images/cm-f6e31b63559f.jpg",
+      "body": "يشارك الفنان المصري أحمد السقا في الموسم الرمضاني المقبل بمسلسل «كتف في كتف»، الذي يدور في إطار اجتماعي تشويقي.\n\nالمسلسل من تأليف مهاب طارق وإخراج شادي عبد السلام، ويشارك في بطولته أحمد غزي وسيد رجب وجنا الأشقر وندى موسى ومحمد عبده.\n\nومن المقرر أن يبدأ السقا تصوير أولى مشاهده، بينما تواصل الشركة المنتجة التعاقد مع باقي أبطال العمل قبل الإعلان الرسمي عن بدء التصوير.",
+      "image_credit": "Wikimedia Commons / Wikiuka (CC BY 4.0)"
     },
     {
       "id": "eb3778711b",
@@ -676,8 +742,9 @@
       "region": "arab",
       "published": "2026-11-30T09:40:00+00:00",
       "excerpt": "نجوم يتألقون في حفل رجال العام بالقاهرة.",
-      "image": "assets/data/images/eb3778711b.jpg",
-      "body": "احتضن وسط القاهرة ليلة 25 نونبر أكبر حدث سنوي لمجلة «جي كيو الشرق الأوسط»: حفل «رجال العام 2026».\n\nاستقبل الضيوف رئيس المحتوى أمين جريسّاتي مع فيفي عبده وأحمد مالك وويل أحمد، على سجادة حمراء مزينة بالستائر.\n\nوحضر أسماء بارزة من الفن المصري، منها منى زكي ويسرا وهند صبري وأمينة خليل وهشام جمال.\n\nوسيطر اللونان الأحمر والأسود على الإطلالات، وظهر محمد فراج ببدلة من تصميم زيف فاروقي."
+      "image": "assets/data/images/cm-fa9d779805bf.jpg",
+      "body": "احتضن وسط القاهرة ليلة 25 نونبر أكبر حدث سنوي لمجلة «جي كيو الشرق الأوسط»: حفل «رجال العام 2026».\n\nاستقبل الضيوف رئيس المحتوى أمين جريسّاتي مع فيفي عبده وأحمد مالك وويل أحمد، على سجادة حمراء مزينة بالستائر.\n\nوحضر أسماء بارزة من الفن المصري، منها منى زكي ويسرا وهند صبري وأمينة خليل وهشام جمال.\n\nوسيطر اللونان الأحمر والأسود على الإطلالات، وظهر محمد فراج ببدلة من تصميم زيف فاروقي.",
+      "image_credit": "Wikimedia Commons / Graham Hodges (CC BY-SA 4.0)"
     },
     {
       "id": "978e36c477",
@@ -689,8 +756,9 @@
       "region": "arab",
       "published": "2026-11-30T09:35:00+00:00",
       "excerpt": "الممثل المصري يطلق مبادرة للتوعية بالتنمر بين النجوم.",
-      "image": "assets/data/images/978e36c477.jpg",
-      "body": "شارك الفنان المصري أحمد حلمي في ترند يستعيد ذكريات التنمر في الطفولة، فنشر صورتين له، قديمة وحالية.\n\nوكتب أنه تعرض للتنمر بسبب كبر أذنيه، وعلق: «وداني بس مكنتش بسمعهم بالرغم إنها كبيرة».\n\nوربط الذكرى بنجاح فيلمه «حدوتة»، فكتب أن الفيلم حقق 100 مليون، وبلغت حصيلته 148.7 مليون جنيه حتى الأحد 29 نونبر، ليحتل المركز الخامس بين أعلى الأفلام إيرادا في تاريخ السينما المصرية.\n\nودعا حلمي زوجته الفنانة منى زكي والفنانين حمدي الميرغني وأحمد بسيوني إلى المشاركة في الترند."
+      "image": "assets/data/images/cm-fa9d779805bf.jpg",
+      "body": "شارك الفنان المصري أحمد حلمي في ترند يستعيد ذكريات التنمر في الطفولة، فنشر صورتين له، قديمة وحالية.\n\nوكتب أنه تعرض للتنمر بسبب كبر أذنيه، وعلق: «وداني بس مكنتش بسمعهم بالرغم إنها كبيرة».\n\nوربط الذكرى بنجاح فيلمه «حدوتة»، فكتب أن الفيلم حقق 100 مليون، وبلغت حصيلته 148.7 مليون جنيه حتى الأحد 29 نونبر، ليحتل المركز الخامس بين أعلى الأفلام إيرادا في تاريخ السينما المصرية.\n\nودعا حلمي زوجته الفنانة منى زكي والفنانين حمدي الميرغني وأحمد بسيوني إلى المشاركة في الترند.",
+      "image_credit": "Wikimedia Commons / Graham Hodges (CC BY-SA 4.0)"
     },
     {
       "id": "1c3ebafc5d",
@@ -702,8 +770,9 @@
       "region": "morocco",
       "published": "2026-11-30T09:30:00+00:00",
       "excerpt": "معرض \"نساء تحت سطوة الرموز\" بالمعهد الفرنسي في فاس.",
-      "image": "assets/data/images/1c3ebafc5d.jpg",
-      "body": "افتتح المعهد الفرنسي بفاس يوم الجمعة معرض «نساء تحت سطوة الرموز» للفنانة التشكيلية سهام الطاهري، للتحسيس بالعنف ضد النساء.\n\nيعتمد المعرض على رموز QR تتيح للزائر الاطلاع على إحصائيات للمندوبية السامية للتخطيط وشهادات لنساء ضحايا ونصوص تشريعية.\n\nويستحضر أيضا رموزا اجتماعية مثل «الحشومة» و«العار» التي قد تكرس الصمت.\n\nوينظم المعرض ضمن حملة الـ16 يوما لمناهضة العنف القائم على النوع الاجتماعي، وتلاه لقاء نقاش جمع الكاتبة حبيبة التوزاني الإدريسي والفنانة سهام الطاهري."
+      "image": "assets/data/images/cm-6632b352e925.jpg",
+      "body": "افتتح المعهد الفرنسي بفاس يوم الجمعة معرض «نساء تحت سطوة الرموز» للفنانة التشكيلية سهام الطاهري، للتحسيس بالعنف ضد النساء.\n\nيعتمد المعرض على رموز QR تتيح للزائر الاطلاع على إحصائيات للمندوبية السامية للتخطيط وشهادات لنساء ضحايا ونصوص تشريعية.\n\nويستحضر أيضا رموزا اجتماعية مثل «الحشومة» و«العار» التي قد تكرس الصمت.\n\nوينظم المعرض ضمن حملة الـ16 يوما لمناهضة العنف القائم على النوع الاجتماعي، وتلاه لقاء نقاش جمع الكاتبة حبيبة التوزاني الإدريسي والفنانة سهام الطاهري.",
+      "image_credit": "Wikimedia Commons / Dosseman (CC BY-SA 4.0)"
     },
     {
       "id": "16daac00e2",
@@ -715,8 +784,9 @@
       "region": "morocco",
       "published": "2026-11-30T09:25:00+00:00",
       "excerpt": "الفيلم الروسي ينال جائزة الجمهور في تظاهرة سينمائية بالرباط.",
-      "image": "assets/data/images/16daac00e2.jpg",
-      "body": "فاز الفيلم الروسي «مونولوج» بجائزة الجمهور في الرباط بعد تصويت المشاهدين المغاربة لأفلام المسابقة الدولية.\n\nعرض الفيلم في قاعة سينما الفن السابع بالعاصمة، ومدته 86 دقيقة، وهو من إخراج الشاب أسان تامايف.\n\nتدور القصة في مستقبل قريب حول غابّو، عالم فلك مسن يعيش وحيدا في جبال أوسيتيا الشمالية وينتظر انفجار نجم منكب الجوزاء، قبل أن يلتقي روبوتا مرشدا يدعى غوغكي.\n\nوقال تامايف إنه سعيد لأنه يصنع السينما من أجل الجمهور، وشكر المغرب على حفاوة الاستقبال، وزار خلال إقامته استوديوهات ورزازات."
+      "image": "assets/data/images/cm-1a0938bd1e98.jpg",
+      "body": "فاز الفيلم الروسي «مونولوج» بجائزة الجمهور في الرباط بعد تصويت المشاهدين المغاربة لأفلام المسابقة الدولية.\n\nعرض الفيلم في قاعة سينما الفن السابع بالعاصمة، ومدته 86 دقيقة، وهو من إخراج الشاب أسان تامايف.\n\nتدور القصة في مستقبل قريب حول غابّو، عالم فلك مسن يعيش وحيدا في جبال أوسيتيا الشمالية وينتظر انفجار نجم منكب الجوزاء، قبل أن يلتقي روبوتا مرشدا يدعى غوغكي.\n\nوقال تامايف إنه سعيد لأنه يصنع السينما من أجل الجمهور، وشكر المغرب على حفاوة الاستقبال، وزار خلال إقامته استوديوهات ورزازات.",
+      "image_credit": "Wikimedia Commons / Jennifer 8. Lee (CC BY-SA 4.0)"
     },
     {
       "id": "c05ab63597",
@@ -728,8 +798,9 @@
       "region": "morocco",
       "published": "2026-11-30T09:20:00+00:00",
       "excerpt": "عاصمة المغرب الاقتصادية تحتضن الدورة 11 من المهرجان الدولي للقفطان.",
-      "image": "assets/data/images/c05ab63597.jpg",
-      "body": "احتضنت الدار البيضاء مساء السبت 28 نونبر الدورة 11 من المهرجان الدولي للقفطان المغربي، احتفاء بتراث القفطان وقدرته على التجدد.\n\nشاركت في العروض أزيد من 11 مصمما من المغرب وخارجه، قدموا تصاميم تمزج الأصالة بالتجديد من تطريز ونقوش وخامات تقليدية.\n\nوقالت مديرة المهرجان صوفيا الحلو إن التظاهرة تروم تعزيز إشعاع القفطان وطنيا ودوليا ودعم إبداعات المصممين المغاربة.\n\nوشاركت المصممة مونية السايسي حسني من فاس للمرة الأولى بمجموعة تعتمد على الطرز، بينما اختارت المصممة سارة لهلالي من فرنسا «الورود» موضوعا لمجموعتها."
+      "image": "assets/data/images/cm-26dcce359f9a.jpg",
+      "body": "احتضنت الدار البيضاء مساء السبت 28 نونبر الدورة 11 من المهرجان الدولي للقفطان المغربي، احتفاء بتراث القفطان وقدرته على التجدد.\n\nشاركت في العروض أزيد من 11 مصمما من المغرب وخارجه، قدموا تصاميم تمزج الأصالة بالتجديد من تطريز ونقوش وخامات تقليدية.\n\nوقالت مديرة المهرجان صوفيا الحلو إن التظاهرة تروم تعزيز إشعاع القفطان وطنيا ودوليا ودعم إبداعات المصممين المغاربة.\n\nوشاركت المصممة مونية السايسي حسني من فاس للمرة الأولى بمجموعة تعتمد على الطرز، بينما اختارت المصممة سارة لهلالي من فرنسا «الورود» موضوعا لمجموعتها.",
+      "image_credit": "Wikimedia Commons / Velvet (CC BY-SA 3.0)"
     },
     {
       "id": "04e6db38ef",
@@ -741,8 +812,9 @@
       "region": "morocco",
       "published": "2026-11-30T09:10:00+00:00",
       "excerpt": "أول تعاون غنائي بين النجم المغربي والفنان اللبناني.",
-      "image": "assets/data/images/04e6db38ef.jpg",
-      "body": "أطلق النجم المغربي سعد لمجرد والفنان اللبناني محمد شاكر أغنية «القمر ديالي»، وهي أول تعاون بينهما بعد مشروع أعلن عنه أواخر 2025.\n\nالأغنية باللهجة المصرية، من كلمات وألحان جمانة جمال وتوزيع حسام الصعبي.\n\nصور الكليب في باريس بإدارة المخرج المغربي أمير الرواني، وشارك فيه فنانون مغاربة منهم رشيد الوالي ومنى فتو.\n\nوكان محمد شاكر فاز بجائزة «الفنان الصاعد المفضل» في حفل Joy Awards في يناير 2026."
+      "image": "assets/data/images/cm-3a6524aa6f42.jpg",
+      "body": "أطلق النجم المغربي سعد لمجرد والفنان اللبناني محمد شاكر أغنية «القمر ديالي»، وهي أول تعاون بينهما بعد مشروع أعلن عنه أواخر 2025.\n\nالأغنية باللهجة المصرية، من كلمات وألحان جمانة جمال وتوزيع حسام الصعبي.\n\nصور الكليب في باريس بإدارة المخرج المغربي أمير الرواني، وشارك فيه فنانون مغاربة منهم رشيد الوالي ومنى فتو.\n\nوكان محمد شاكر فاز بجائزة «الفنان الصاعد المفضل» في حفل Joy Awards في يناير 2026.",
+      "image_credit": "Wikimedia Commons / Unknown or not provided Retouched by Mmxx (Public domain)"
     },
     {
       "id": "5176e43713",
@@ -754,8 +826,9 @@
       "region": "arab",
       "published": "2026-11-30T09:05:00+00:00",
       "excerpt": "ظهر الممثل أثناء التصوير بعد شائعات عن خلافات، فيما نفى زملاؤه بيرس بروسنان وهيلين ميرين وجودها.",
-      "image": "assets/data/images/5176e43713.jpg",
-      "body": "ظهر الممثل البريطاني توم هاردي في موقع تصوير الموسم الثالث من مسلسل «MobLand»، وهو يضحك ويمزح مع الفريق.\n\nوجاء ذلك بعد أشهر من الحديث عن إبعاده من العمل، قبل أن يتأكد عودته بدور «هاري دا سوزا» مع تجديد المسلسل لموسم ثالث.\n\nوكانت هيلين ميرين أول من أكد مشاركته، وقالت إن الفريق يحب العمل معه ويرغب في الاستمرار. أما بيرس بروسنان فوصف التوتر المتداول بأنه «عاصفة في فنجان».\n\nويتقاسم هاردي البطولة مع ميرين وبروسنان في المسلسل الذي تعرضه منصة باراماونت+."
+      "image": "assets/data/images/cm-4848a01f2b18.jpg",
+      "body": "ظهر الممثل البريطاني توم هاردي في موقع تصوير الموسم الثالث من مسلسل «MobLand»، وهو يضحك ويمزح مع الفريق.\n\nوجاء ذلك بعد أشهر من الحديث عن إبعاده من العمل، قبل أن يتأكد عودته بدور «هاري دا سوزا» مع تجديد المسلسل لموسم ثالث.\n\nوكانت هيلين ميرين أول من أكد مشاركته، وقالت إن الفريق يحب العمل معه ويرغب في الاستمرار. أما بيرس بروسنان فوصف التوتر المتداول بأنه «عاصفة في فنجان».\n\nويتقاسم هاردي البطولة مع ميرين وبروسنان في المسلسل الذي تعرضه منصة باراماونت+.",
+      "image_credit": "Wikimedia Commons / DCAllStar (CC0)"
     },
     {
       "id": "cbf700b908",
@@ -767,8 +840,9 @@
       "region": "morocco",
       "published": "2026-11-30T09:05:00+00:00",
       "excerpt": "الفيلم الكاميروني يفوز بالجائزة الكبرى للدورة 23 لمهرجان مراكش.",
-      "image": "assets/data/images/cbf700b908.jpg",
-      "body": "نال الفيلم الكاميروني «بيت الريح» للمخرج أوغست برنار كويمو يانغو النجمة الذهبية، الجائزة الكبرى للدورة 23 من مهرجان مراكش.\n\nوهو أول فيلم روائي طويل لمخرجه، وتنافس مع 12 فيلما آخر في المسابقة الرسمية.\n\nتدور القصة حول جوزيت، امرأة ثمانينية تعيش وحدها في ياوندي بعد سفر أبنائها إلى الغرب، وتدفعهم إلى بناء بيوت في الكاميرون على أمل أن يعودوا ويلتئم شمل العائلة.\n\nويهز توازنها الهش علاقة غير متوقعة تنشأ بينها وبين سارة، شابة من الحي نفسه.\n\nوأعلنت لجنة التحكيم الفائز مساء السبت في قصر المؤتمرات بمراكش."
+      "image": "assets/data/images/cm-1a0938bd1e98.jpg",
+      "body": "نال الفيلم الكاميروني «بيت الريح» للمخرج أوغست برنار كويمو يانغو النجمة الذهبية، الجائزة الكبرى للدورة 23 من مهرجان مراكش.\n\nوهو أول فيلم روائي طويل لمخرجه، وتنافس مع 12 فيلما آخر في المسابقة الرسمية.\n\nتدور القصة حول جوزيت، امرأة ثمانينية تعيش وحدها في ياوندي بعد سفر أبنائها إلى الغرب، وتدفعهم إلى بناء بيوت في الكاميرون على أمل أن يعودوا ويلتئم شمل العائلة.\n\nويهز توازنها الهش علاقة غير متوقعة تنشأ بينها وبين سارة، شابة من الحي نفسه.\n\nوأعلنت لجنة التحكيم الفائز مساء السبت في قصر المؤتمرات بمراكش.",
+      "image_credit": "Wikimedia Commons / Jennifer 8. Lee (CC BY-SA 4.0)"
     },
     {
       "id": "ba32d4c7bf",
@@ -780,8 +854,9 @@
       "region": "morocco",
       "published": "2026-11-30T09:00:00+00:00",
       "excerpt": "حصيلة الدورة 23 من مهرجان مراكش: 74 فيلماً وحوالي 50 ألف متفرج في تسعة أيام.",
-      "image": "assets/data/images/ba32d4c7bf.jpg",
-      "body": "اختتمت مساء السبت 28 نونبر الدورة الثالثة والعشرون من المهرجان الدولي للفيلم بمراكش، بعد تسعة أيام من العروض واللقاءات الفنية والمهنية.\n\nعرضت الدورة 74 فيلما من 38 بلدا، بينها 10 أفلام في عرضها العالمي الأول و11 فيلما تمثل بلدانها في سباق جوائز الأوسكار.\n\nوسجل المهرجان رقما قياسيا في الحضور، إذ تابع قرابة 50 ألف متفرج العروض مجانا.\n\nوأعلنت لجنة التحكيم برئاسة الممثلة الفرنسية ماريون كوتيار أسماء الفائزين في حفل بقصر المؤتمرات، وتوج الفيلم الكاميروني «بيت الريح» بالنجمة الذهبية.\n\nوكرمت الدورة الممثلين الأمريكيين جيف غولدبلوم وجون تورتورو، والفنان المغربي يونس ميكري."
+      "image": "assets/data/images/cm-fe3a4fe23e9c.jpg",
+      "body": "اختتمت مساء السبت 28 نونبر الدورة الثالثة والعشرون من المهرجان الدولي للفيلم بمراكش، بعد تسعة أيام من العروض واللقاءات الفنية والمهنية.\n\nعرضت الدورة 74 فيلما من 38 بلدا، بينها 10 أفلام في عرضها العالمي الأول و11 فيلما تمثل بلدانها في سباق جوائز الأوسكار.\n\nوسجل المهرجان رقما قياسيا في الحضور، إذ تابع قرابة 50 ألف متفرج العروض مجانا.\n\nوأعلنت لجنة التحكيم برئاسة الممثلة الفرنسية ماريون كوتيار أسماء الفائزين في حفل بقصر المؤتمرات، وتوج الفيلم الكاميروني «بيت الريح» بالنجمة الذهبية.\n\nوكرمت الدورة الممثلين الأمريكيين جيف غولدبلوم وجون تورتورو، والفنان المغربي يونس ميكري.",
+      "image_credit": "Wikimedia Commons / Frank Schulenburg (CC BY-SA 4.0)"
     },
     {
       "id": "c961c996f9",
@@ -793,8 +868,9 @@
       "region": "morocco",
       "published": "2026-11-28T23:54:04+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/c961c996f9.jpg",
-      "body": "اختتمت يوم 26 نونبر الدورة التاسعة من «ورشات الأطلس» ضمن مهرجان مراكش، بإعلان جوائز بلغت قيمتها 125 ألف أورو.\n\nوعلى مدى خمسة أيام، من 22 إلى 26 نونبر، جمعت الورشات نحو 350 مهنيا في السينما لمواكبة 30 مشروعا وفيلما من 14 بلدا، مع أكثر من 235 جلسة عمل و575 لقاء فرديا في سوق الإنتاج المشترك.\n\nوفاز فيلم «Bijoux Faux» للمخرج اللبناني جيسي موسالم بالجائزة الأولى لما بعد الإنتاج بقيمة 30 ألف أورو.\n\nوتصدر فيلم «أمريكا وراء الباب» للمخرجة الفلسطينية ليلى عباس جوائز التطوير بـ25 ألف أورو، وجاء بعده مشروع المخرجة المغربية ياسمين بنكيران «La valse des sauvages».\n\nوبعد يومين، نالت ثلاثة أفلام سبق أن واكبتها الورشات جوائز رسمية في المهرجان."
+      "image": "assets/data/images/cm-f926c828cc96.jpg",
+      "body": "اختتمت يوم 26 نونبر الدورة التاسعة من «ورشات الأطلس» ضمن مهرجان مراكش، بإعلان جوائز بلغت قيمتها 125 ألف أورو.\n\nوعلى مدى خمسة أيام، من 22 إلى 26 نونبر، جمعت الورشات نحو 350 مهنيا في السينما لمواكبة 30 مشروعا وفيلما من 14 بلدا، مع أكثر من 235 جلسة عمل و575 لقاء فرديا في سوق الإنتاج المشترك.\n\nوفاز فيلم «Bijoux Faux» للمخرج اللبناني جيسي موسالم بالجائزة الأولى لما بعد الإنتاج بقيمة 30 ألف أورو.\n\nوتصدر فيلم «أمريكا وراء الباب» للمخرجة الفلسطينية ليلى عباس جوائز التطوير بـ25 ألف أورو، وجاء بعده مشروع المخرجة المغربية ياسمين بنكيران «La valse des sauvages».\n\nوبعد يومين، نالت ثلاثة أفلام سبق أن واكبتها الورشات جوائز رسمية في المهرجان.",
+      "image_credit": "Wikimedia Commons / Bryan Berlin (CC BY-SA 4.0)"
     },
     {
       "id": "317d6fc6ff",
@@ -806,8 +882,9 @@
       "region": "morocco",
       "published": "2026-11-28T23:51:58+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/317d6fc6ff.jpg",
-      "body": "خطف الفنانان المغربيان محمود ميكري وشقيقه الأصغر يونس الأنظار على السجادة الحمراء للمهرجان الدولي للفيلم بمراكش.\n\nعانق محمود شقيقه يونس وقبله أمام المصورين، وسط ابتسامات الحضور.\n\nوتبادل الشقيقان إشارات مرحة مع المصورين، والتقطا صورا جماعية مع ضيفتين على السجادة.\n\nوجاء الظهور بينما كان المهرجان يحتفي بمسيرة يونس ميكري، الذي تسلم النجمة الذهبية التكريمية مساء الأربعاء 25 نونبر في قصر المؤتمرات."
+      "image": "assets/data/images/cm-fe3a4fe23e9c.jpg",
+      "body": "خطف الفنانان المغربيان محمود ميكري وشقيقه الأصغر يونس الأنظار على السجادة الحمراء للمهرجان الدولي للفيلم بمراكش.\n\nعانق محمود شقيقه يونس وقبله أمام المصورين، وسط ابتسامات الحضور.\n\nوتبادل الشقيقان إشارات مرحة مع المصورين، والتقطا صورا جماعية مع ضيفتين على السجادة.\n\nوجاء الظهور بينما كان المهرجان يحتفي بمسيرة يونس ميكري، الذي تسلم النجمة الذهبية التكريمية مساء الأربعاء 25 نونبر في قصر المؤتمرات.",
+      "image_credit": "Wikimedia Commons / Frank Schulenburg (CC BY-SA 4.0)"
     },
     {
       "id": "a50cd37d28",
@@ -819,8 +896,9 @@
       "region": "morocco",
       "published": "2026-11-28T23:47:35+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/a50cd37d28.jpg",
-      "body": "أعلن المهرجان الدولي للفيلم بمراكش جوائز دورته الثالثة والعشرين مساء السبت، وكانت النجمة الذهبية من نصيب الفيلم الكاميروني «بيت الريح».\n\nونال فيلم «فتيات حزينات» للمخرجة المكسيكية فيرناندا توفار جائزة لجنة التحكيم، ونالت «بنيمانا» للمخرجة الرواندية ماري كليمونتين دوسابيجامبو تنويها خاصا.\n\nوفاز رفيقي فاريالا بجائزة الإخراج عن «فتى الكونغو»، وتقاسمت ماريا ناكوزي وريم مروة جائزة أفضل أداء نسائي عن فيلم «غضب».\n\nأما جائزة أفضل أداء رجالي فذهبت إلى بيونار مونتو عن فيلم «ماري مادلين» للمخرجة جيسيكا جينيوس."
+      "image": "assets/data/images/cm-fe3a4fe23e9c.jpg",
+      "body": "أعلن المهرجان الدولي للفيلم بمراكش جوائز دورته الثالثة والعشرين مساء السبت، وكانت النجمة الذهبية من نصيب الفيلم الكاميروني «بيت الريح».\n\nونال فيلم «فتيات حزينات» للمخرجة المكسيكية فيرناندا توفار جائزة لجنة التحكيم، ونالت «بنيمانا» للمخرجة الرواندية ماري كليمونتين دوسابيجامبو تنويها خاصا.\n\nوفاز رفيقي فاريالا بجائزة الإخراج عن «فتى الكونغو»، وتقاسمت ماريا ناكوزي وريم مروة جائزة أفضل أداء نسائي عن فيلم «غضب».\n\nأما جائزة أفضل أداء رجالي فذهبت إلى بيونار مونتو عن فيلم «ماري مادلين» للمخرجة جيسيكا جينيوس.",
+      "image_credit": "Wikimedia Commons / Frank Schulenburg (CC BY-SA 4.0)"
     },
     {
       "id": "62997f6597",
@@ -832,8 +910,9 @@
       "region": "morocco",
       "published": "2026-11-28T23:13:41+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/62997f6597.jpg",
-      "body": "يتتبع «بيت الريح»، الفائز بالنجمة الذهبية في مراكش، حياة جوزيت، الثمانينية التي تعيش وحدها في ياوندي بعدما سافر أبناؤها كلهم إلى الغرب.\n\nتدفع جوزيت أبناءها إلى بناء بيوت في الكاميرون أملا في عودتهم، لكن هذه الخطة والتوازن الهش لحياتها اليومية يهتزان حين تنشأ علاقة غير متوقعة مع سارة، شابة من الحي.\n\nالفيلم هو العمل الروائي الأول للمخرج الكاميروني أوغست برنار كويمو يانغو، وقد نافس 12 فيلما في المسابقة الرسمية.\n\nوتوج بالجائزة الكبرى في ختام الدورة 23 التي نظمت تحت الرعاية السامية للملك محمد السادس."
+      "image": "assets/data/images/cm-fe3a4fe23e9c.jpg",
+      "body": "يتتبع «بيت الريح»، الفائز بالنجمة الذهبية في مراكش، حياة جوزيت، الثمانينية التي تعيش وحدها في ياوندي بعدما سافر أبناؤها كلهم إلى الغرب.\n\nتدفع جوزيت أبناءها إلى بناء بيوت في الكاميرون أملا في عودتهم، لكن هذه الخطة والتوازن الهش لحياتها اليومية يهتزان حين تنشأ علاقة غير متوقعة مع سارة، شابة من الحي.\n\nالفيلم هو العمل الروائي الأول للمخرج الكاميروني أوغست برنار كويمو يانغو، وقد نافس 12 فيلما في المسابقة الرسمية.\n\nوتوج بالجائزة الكبرى في ختام الدورة 23 التي نظمت تحت الرعاية السامية للملك محمد السادس.",
+      "image_credit": "Wikimedia Commons / Frank Schulenburg (CC BY-SA 4.0)"
     },
     {
       "id": "a69ba42156",
@@ -845,8 +924,9 @@
       "region": "morocco",
       "published": "2026-11-28T23:03:00+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/a69ba42156.jpg",
-      "body": "أعلن المهرجان الدولي للفيلم بمراكش جوائز دورته 23 في حفل ختام احتضنه قصر المؤتمرات، وتصدرها «بيت الريح» بالنجمة الذهبية.\n\nوتكونت لجنة التحكيم، إلى جانب رئيستها ماريون كوتيار، من ثمانية سينمائيين، منهم الممثل الدنماركي كلايس بانغ والمخرجة التونسية كوثر بن هنية والمخرج المغربي سعيد حميش بن العربي، وفصلت بين 13 فيلما.\n\nوحصلت ثلاثة من الأفلام الستة المتوجة، وهي «بنيمانا» و«فتى الكونغو» و«غضب»، على مواكبة من «ورشات الأطلس» قبل فوزها.\n\nوتبرز هذه النتائج أثر المهرجان في دعم المواهب الصاعدة وتعزيز إشعاع السينما العربية والإفريقية."
+      "image": "assets/data/images/cm-fe3a4fe23e9c.jpg",
+      "body": "أعلن المهرجان الدولي للفيلم بمراكش جوائز دورته 23 في حفل ختام احتضنه قصر المؤتمرات، وتصدرها «بيت الريح» بالنجمة الذهبية.\n\nوتكونت لجنة التحكيم، إلى جانب رئيستها ماريون كوتيار، من ثمانية سينمائيين، منهم الممثل الدنماركي كلايس بانغ والمخرجة التونسية كوثر بن هنية والمخرج المغربي سعيد حميش بن العربي، وفصلت بين 13 فيلما.\n\nوحصلت ثلاثة من الأفلام الستة المتوجة، وهي «بنيمانا» و«فتى الكونغو» و«غضب»، على مواكبة من «ورشات الأطلس» قبل فوزها.\n\nوتبرز هذه النتائج أثر المهرجان في دعم المواهب الصاعدة وتعزيز إشعاع السينما العربية والإفريقية.",
+      "image_credit": "Wikimedia Commons / Frank Schulenburg (CC BY-SA 4.0)"
     },
     {
       "id": "892e7f96a7",
@@ -858,8 +938,9 @@
       "region": "morocco",
       "published": "2026-11-28T23:02:55+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/892e7f96a7.jpg",
-      "body": "أشادت الفنانة التونسية هند صبري من مراكش بمكانة المرأة المغربية، وقالت إنها فخورة بوصولها إلى أعلى مواقع المسؤولية.\n\nوجاء كلامها على هامش مشاركتها في الدورة 23 من المهرجان الدولي للفيلم.\n\nورأت أن حضور المرأة المغربية في مراكز القرار يحمل دلالة رمزية تتجاوز الحدود، ويعكس قوتها وقدرتها على تحقيق طموحاتها مع الحفاظ على هويتها.\n\nوقالت إنها ترفض توظيف الجنسيات في أدوار نمطية في السينما، وإن المخرج صاحب الرؤية الأولى، لكن التمثيل مسؤولية إبداعية تتجاوز الصور الجاهزة."
+      "image": "assets/data/images/cm-8cf4a2c3181e.jpg",
+      "body": "أشادت الفنانة التونسية هند صبري من مراكش بمكانة المرأة المغربية، وقالت إنها فخورة بوصولها إلى أعلى مواقع المسؤولية.\n\nوجاء كلامها على هامش مشاركتها في الدورة 23 من المهرجان الدولي للفيلم.\n\nورأت أن حضور المرأة المغربية في مراكز القرار يحمل دلالة رمزية تتجاوز الحدود، ويعكس قوتها وقدرتها على تحقيق طموحاتها مع الحفاظ على هويتها.\n\nوقالت إنها ترفض توظيف الجنسيات في أدوار نمطية في السينما، وإن المخرج صاحب الرؤية الأولى، لكن التمثيل مسؤولية إبداعية تتجاوز الصور الجاهزة.",
+      "image_credit": "Wikimedia Commons / Segolene Liger (CC BY-SA 4.0)"
     },
     {
       "id": "68962c5dd1",
@@ -871,8 +952,9 @@
       "region": "morocco",
       "published": "2026-11-28T22:31:44+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/68962c5dd1.jpg",
-      "body": "توج الفيلم الكاميروني «بيت الريح» بالنجمة الذهبية في ختام الدورة 23 من المهرجان الدولي للفيلم بمراكش.\n\nتنافس في المسابقة الرسمية 13 فيلما، وأعلنت لجنة التحكيم الفائزين في حفل بقصر المؤتمرات بحضور جماهيري كبير.\n\nوعرضت الدورة، التي انطلقت يوم 20 نونبر، 74 فيلما من 38 بلدا، واستقطبت نحو 50 ألف متفرج.\n\nوشهدت تكريم الممثلين الأمريكيين جيف غولدبلوم وجون تورتورو والفنان المغربي يونس ميكري."
+      "image": "assets/data/images/cm-fe3a4fe23e9c.jpg",
+      "body": "توج الفيلم الكاميروني «بيت الريح» بالنجمة الذهبية في ختام الدورة 23 من المهرجان الدولي للفيلم بمراكش.\n\nتنافس في المسابقة الرسمية 13 فيلما، وأعلنت لجنة التحكيم الفائزين في حفل بقصر المؤتمرات بحضور جماهيري كبير.\n\nوعرضت الدورة، التي انطلقت يوم 20 نونبر، 74 فيلما من 38 بلدا، واستقطبت نحو 50 ألف متفرج.\n\nوشهدت تكريم الممثلين الأمريكيين جيف غولدبلوم وجون تورتورو والفنان المغربي يونس ميكري.",
+      "image_credit": "Wikimedia Commons / Frank Schulenburg (CC BY-SA 4.0)"
     },
     {
       "id": "f7652ac9ef",
@@ -884,8 +966,9 @@
       "region": "morocco",
       "published": "2026-11-28T22:18:00+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/f7652ac9ef.jpg",
-      "body": "قالت رئيسة لجنة التحكيم ماريون كوتيار في حفل الختام إن السينما فن بالغ القوة، وإن أفلاما لم ترد في قائمة المتوجين تركت في نفوس اللجنة أثرا لا يمحى.\n\nوأضافت أن الأفلام التي اختارت اللجنة تكريمها أيقظت فيهم الإحساس العميق بأنهم أحياء.\n\nوتوج بالنجمة الذهبية الفيلم الكاميروني «بيت الريح»، وهو أول عمل روائي لمخرجه أوغست برنار كويمو يانغو.\n\nوتقاسمت الممثلتان اللبنانيتان ماريا ناكوزي وريم مروة جائزة أفضل أداء نسائي عن فيلم «غضب»."
+      "image": "assets/data/images/cm-f926c828cc96.jpg",
+      "body": "قالت رئيسة لجنة التحكيم ماريون كوتيار في حفل الختام إن السينما فن بالغ القوة، وإن أفلاما لم ترد في قائمة المتوجين تركت في نفوس اللجنة أثرا لا يمحى.\n\nوأضافت أن الأفلام التي اختارت اللجنة تكريمها أيقظت فيهم الإحساس العميق بأنهم أحياء.\n\nوتوج بالنجمة الذهبية الفيلم الكاميروني «بيت الريح»، وهو أول عمل روائي لمخرجه أوغست برنار كويمو يانغو.\n\nوتقاسمت الممثلتان اللبنانيتان ماريا ناكوزي وريم مروة جائزة أفضل أداء نسائي عن فيلم «غضب».",
+      "image_credit": "Wikimedia Commons / Bryan Berlin (CC BY-SA 4.0)"
     },
     {
       "id": "c0124fc6a0",
@@ -897,8 +980,9 @@
       "region": "morocco",
       "published": "2026-11-28T22:03:13+00:00",
       "excerpt": "أخبار الفن والثقافة بالمغرب.",
-      "image": "assets/data/images/c0124fc6a0.jpg",
-      "body": "قال المخرج المصري عمر هلال إن مهرجان مراكش فضاء يحفز المخرجين على استلهام أساليب جديدة في الحكي وإغناء رؤيتهم الإبداعية.\n\nجاء ذلك في حوار على هامش العرض العالمي الأول لفيلمه الروائي الطويل «أضعف خلقه» ضمن الدورة 23.\n\nوقال إن اختيار فيلمه للمشاركة شرف كبير، وإنه يحمل بعدا إنسانيا كونيا لأنه يحكي قصة أب يكافح من أجل أسرته.\n\nوأضاف أن صعوبات الحياة قد تدفع الإنسان إلى تجاوز بعض مبادئه، وأن بطل الفيلم ينتصر في النهاية لقيمه رغم أخطائه."
+      "image": "assets/data/images/cm-0563f5f1d4a3.jpg",
+      "body": "قال المخرج المصري عمر هلال إن مهرجان مراكش فضاء يحفز المخرجين على استلهام أساليب جديدة في الحكي وإغناء رؤيتهم الإبداعية.\n\nجاء ذلك في حوار على هامش العرض العالمي الأول لفيلمه الروائي الطويل «أضعف خلقه» ضمن الدورة 23.\n\nوقال إن اختيار فيلمه للمشاركة شرف كبير، وإنه يحمل بعدا إنسانيا كونيا لأنه يحكي قصة أب يكافح من أجل أسرته.\n\nوأضاف أن صعوبات الحياة قد تدفع الإنسان إلى تجاوز بعض مبادئه، وأن بطل الفيلم ينتصر في النهاية لقيمه رغم أخطائه.",
+      "image_credit": "Wikimedia Commons / Wikiuka (CC BY 4.0)"
     }
   ]
 }
