@@ -1,0 +1,27 @@
+name: hourly-news
+on:
+  schedule:
+    - cron: "6 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Update news
+        run: python3 update_news.py --days 7 --limit 30
+      - name: Commit changes
+        run: |
+          git config user.email "contact@nojoum7.com"
+          git config user.name "noujoum7-bot"
+          git add assets/data/news.json assets/data/images
+          git diff --cached --quiet || git commit -m "Hourly news update"
+          git push
