@@ -135,6 +135,13 @@ const RUBRIC_PAGE = { tv: "tv.html", film: "cinema.html", theater: "theatre.html
       img.onerror = () => { const fig = img.closest("figure"); if (fig) fig.hidden = true; };
       img.src = item.image;
       img.alt = item.title;
+      const fig = img.closest("figure");
+      if (fig) {
+        let cap = fig.querySelector(".img-credit");
+        if (!cap) { cap = document.createElement("figcaption"); cap.className = "img-credit"; fig.appendChild(cap); }
+        cap.textContent = item.image_credit ? "صورة: " + item.image_credit : "";
+        cap.hidden = !item.image_credit;
+      }
     }
 
     $("#storyContent").innerHTML = makeBody(item).map(p => `<p>${escapeHtml(p)}</p>`).join("");
