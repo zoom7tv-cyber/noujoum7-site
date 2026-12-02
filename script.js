@@ -237,9 +237,6 @@
       slides.forEach((slide, i) => {
         const item = list[i % list.length];
         slide.style.setProperty("--slide-img", `url('${item.image}')`);
-        let credit = $(".hero-credit", slide);
-        if (!credit) { credit = document.createElement("span"); credit.className = "hero-credit"; slide.appendChild(credit); }
-        credit.textContent = item.image_credit ? "صورة: " + item.image_credit : "";
         const chip = $(".hero-chip", slide);
         const heading = $("h1", slide);
         const cta = $(".hero-cta", slide);
