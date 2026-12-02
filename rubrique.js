@@ -115,7 +115,7 @@
             $("#videoModalText").textContent = x.item.excerpt || "";
             const more = $("#videoModalMore");
             if (more) more.hidden = true;
-            frame.innerHTML = `<iframe src="${x.v.embed}" title="${escapeHtml(x.item.title || "video")}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+            frame.innerHTML = `<iframe src="${escapeHtml(x.v.embed)}" title="${escapeHtml(x.item.title || "video")}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
             modal.hidden = false;
           });
         });
