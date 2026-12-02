@@ -433,7 +433,11 @@
         /* تنويع: أول منشور لكل فنان ثم البقية */
         const firsts = [], rest = [], seenUser = new Set();
         good.forEach(it => { if (seenUser.has(it.username)) rest.push(it); else { seenUser.add(it.username); firsts.push(it); } });
-        const picked = firsts.concat(rest);
+        /* 8 cases visibles + rotation quotidienne des artistes (jour Unix % nombre d'artistes) */
+        const pickedAll = firsts.concat(rest);
+        const nAll = pickedAll.length;
+        const off = nAll > 8 ? (Math.floor(Date.now() / 86400000) % nAll) : 0;
+        const picked = pickedAll.slice(off).concat(pickedAll.slice(0, off)).slice(0, 8);
         html = picked.map(item => `
         <a class="ig-card" href="article.html?id=${encodeURIComponent(item.id)}">
           <span class="ig-card__media"><img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" onerror="this.closest('.ig-card').remove()"><span class="ig-card__artist">${escapeHtml(item.artist)}</span></span>
